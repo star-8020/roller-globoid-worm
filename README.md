@@ -1,0 +1,39 @@
+# roller-globoid-worm
+
+휠과 한 몸인 경사 톱니의 양쪽 면에서 롤러 두 줄이 순환하는 장구형 웜기어의 구조와 계산을 공개합니다. 다른 사람이 이 구조를 독점하지 못하게 하려는 방어 공개입니다.
+A defensive publication of an hourglass worm gear in which two roller rows recirculate along the flanks of tapered one-piece wheel teeth: structure, drawings and calculation code.
+
+- 한국어: [DISCLOSURE.ko.md](DISCLOSURE.ko.md)
+- English: [DISCLOSURE.en.md](DISCLOSURE.en.md)
+
+![Assembly](figures/fig1_one_piece.png)
+
+**상태 / Status:** 형상과 하중 분담만 계산했고 시제품은 없습니다. Geometry and load sharing calculated only, no prototype.
+
+## 계산 다시 하기 / Reproduce
+```
+pip install numpy scipy matplotlib
+cd src
+python verify.py            # 검산 / independent check
+python twist.py             # 비틀림, 미끄럼 / twist and sliding
+python study.py             # results.csv
+python results.py           # capacity.csv. 옆면을 다시 찾으려면 --search / add --search to repeat the flank search
+python scan2000.py          # 설계 탐색 / design search (plain flank)
+python oversize.py          # 굵은 롤러 예압 / preload by thicker rollers
+python figures.py           # 그림 / drawings
+cd table                    # 테이블 크기 / table size
+PYTHONPATH=.. python sizing.py     # 토크, 강성, 수명, 처짐 / torque, stiffness, life, deflection
+PYTHONPATH=.. python check3d.py    # 3차원 확인 / independent 3-D check
+PYTHONPATH=.. python surfaces.py   # 시제품의 면 좌표와 확인 / prototype surfaces and check
+cd ../backlash
+python clamp.py             # 변형: 부싱을 옮겨 조정 / variant: shifting the bushing
+python thrust.py            # 부싱 턱 하중과 효율 / flange load and efficiency
+```
+
+## 특허 / Patents
+공개자는 이 내용으로 특허를 받지 않으며, 누구나 만들고 쓸 수 있습니다. 다른 사람의 특허에 대한 권리를 주지는 않습니다.
+The person disclosing this will not seek patents on it. Anyone may make and use it. No rights under patents of others are granted.
+
+## 라이선스 / Licence
+- 코드 / Code (`src/`): Apache-2.0, [LICENSE](LICENSE)
+- 문서, 그림, 좌표 / Text, figures, points: CC BY 4.0, [LICENSE-docs](LICENSE-docs)

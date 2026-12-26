@@ -1,0 +1,175 @@
+# Hourglass worm gear with tapered teeth and two recirculating roller rows: technical disclosure
+
+- Type: defensive publication. The content is disclosed so that anyone may make and use it.
+- Disclosed by: GitHub account star-8020 / Date: 2026-12-27
+- Korean version: [DISCLOSURE.ko.md](DISCLOSURE.ko.md)
+- Keywords: hourglass worm, globoid worm, double-enveloping worm, recirculating roller, roller worm gear, backlash removal, preload, machine tool rotary table
+- Use: intended for rotary and tilting tables of machine tools; other positioning devices are possible.
+
+**[calculated]** marks what the code in `src/` shows. **[proposed]** marks structure that has been neither built nor tested. No prototype exists.
+
+**Contributions:** recirculating the rollers through the worm, laying rollers on both flanks of tapered teeth made in one piece with the wheel, using two raceway loops to carry load in both directions and remove backlash, the variant in which one loop is shifted about the wheel axis and clamped, plain bushings and the smallest number of parts are the ideas of the person disclosing them. The preload by thicker rollers in one loop, the calculations, drawings, other variants and text were prepared with the help of an AI tool.
+
+## 1. Structure
+The teeth (3) are one piece with the wheel (2) and become narrower towards their tips. On each of the two inclined flanks of a tooth lies a row of cylindrical rollers (4a, 4b), with the roller axis along the flank in the direction of the tooth height. The two rows recirculate separately through return holes (6) in the hourglass worm (1). One row carries load in one direction, the other row in the opposite direction.
+
+The worm is one undivided part. Slightly thicker rollers in one of the two rows remove the backlash and apply a preload (section 5). Plain precision bushings support the worm shaft; axial play is set by pushing one bushing and clamping it. There is no bearing for the adjustment and no moving tooth.
+
+Worm raceways, wheel teeth and rollers are all made of hardened high-grade bearing steel (for example SUJ2 or 100Cr6) **[proposed]**. Because the contact rolls, the wheel does not need the bronze of a sliding worm gear. The wheel may be smaller than the table it drives.
+
+![Structure](figures/fig1_one_piece.png)
+
+1 hourglass worm, 2 wheel, 3 tapered tooth in one piece with the wheel, 4a and 4b roller rows, 5 worm groove, 6 return hole, 8 cover (may be part of the housing), 9 turn-round at the end
+
+## 2. Groove geometry [calculated]
+Let z be the wheel axis and let the worm axis run in the x direction through (0, a, 0). The wheel pitch radius is r2, the worm throat radius r1 = a - r2 and the ratio i. At wheel angle θ the pitch radius of the worm is ρ(θ) = a - r2 cosθ.
+
+The roller axis passes through the pitch point, is perpendicular to the relative velocity of worm and wheel there, and is inclined to the wheel radius by the flank angle. Carrying this line into worm coordinates (rotation by -iθ about the worm axis) for all θ gives the mid-surface of the groove. The worm flank and the tooth flank are its parallel surfaces, one roller radius to either side.
+
+- **Flank angle:** if half the wrap angle exceeds the flank angle, the groove wall leans inwards at the ends of the worm, which makes machining and assembly difficult. Half the wrap angle is therefore kept at or below the flank angle.
+- **Undercut:** in the example the smallest radius of curvature of the worm flank is more than 35 times the roller radius, so no undercut occurs.
+- **Tooth width:** ±18° and ±28° around the worm gave almost the same torque (centre distance 200 mm). Wider teeth add hardly any loaded rollers.
+
+## 3. Recirculation [proposed]
+![Circuit](figures/fig2_circuit.png)
+
+- At the end of the groove the rollers turn round in a channel of the end cap (9) and come back through a hole (6) drilled directly in the worm. The figure shows one of the two circuits. A divided worm (section 5.2) has one circuit in each half.
+- The end caps must be small enough to clear the wheel teeth. The rollers therefore first descend towards the return hole inside the end of the worm body and then turn round.
+- Where no tooth faces the rollers, the cover (8) retains them. Lips of the worm groove may also hold the roller ends.
+- The ends of the worm are longer in circumference than the throat, by 10 % for a wrap of ±15° and 18 % for ±20° **[calculated]**. The row is not filled completely but leaves this much free space, or the spacers have clearance.
+- The roller ends are crowned by 5 to 10 µm. This costs 8 to 16 % of the capacity but avoids edge stress **[calculated; edge stress itself was not]**.
+
+## 4. How much load it carries [calculated]
+With teeth fixed to the wheel, the arc of the worm groove tilts relative to the tooth as the wheel turns. The remaining difference in curvature is (sin θm - sin θ)/ρ, where θm is half the wrap angle. Of the rollers that face one tooth only about 1 to 3 therefore carry load; all teeth in mesh together have about 3 to 9 loaded rollers.
+
+![Flank shape needed as the wheel turns](figures/fig8_tilt_en.png)
+
+The figure comes from a separate 3-D coordinate calculation at a centre distance of 200 mm. While one tooth travels from one end of the worm to the other, the flank shape that the roller row asks for changes by about 1.4 mm at the edges of the tooth (±17 mm). Rollers can make up only some ten µm by deforming, so no choice of a fixed flank shape gives contact over a wide face throughout the mesh.
+
+![Gap](figures/fig3_gap.png)
+
+For a centre distance of 100 mm, 592 combinations of roller diameter and length, flank angle, wrap, number of teeth and worm diameter were compared. The table gives the wheel torque in N·m of the better designs, after the shapes of tooth flank and worm raceway were searched for torque, at a contact pressure of 2000 MPa for rollers and 2100 MPa for balls. Taking this pressure as a basis for long service is an assumption.
+
+| Arrangement | Ratio 20 | Ratio 40 |
+|---|---|---|
+| **Main arrangement: tapered teeth, rollers, undivided worm** | 97 (rollers 3 × 9 mm) | 153 (rollers 2 × 6 mm) |
+| Same with tooth errors of ±5 µm | 95 | 67 |
+| Variant: tapered teeth, rollers, divided worm (one half per direction) | 90 | 124 |
+| Tapered teeth, one row of balls | 53 | 21 |
+| Pivoted shoes, rollers (section 6) | 755 | 772 |
+
+At the static limit (4000 MPa for rollers) the torque is about 1350 N·m with the whole worm and, at ratio 40, about 850 N·m with one half.
+
+![Torque](figures/fig4_capacity.png)
+
+**Where it fits:** a sliding double-enveloping worm gear of the same centre distance has a catalogue rating of 1219 to 1261 N·m and a thermal rating without fan of 471 to 563 N·m (Winsmith D-90, 1750 rpm). The present arrangement does not replace a reducer for high torque. It carries 1.8 to 7.4 times the torque of the same arrangement with balls. It suits positioning drives of moderate torque in which backlash has to be set to a small value.
+
+**Efficiency:** the main arrangement is not more efficient than a sliding hourglass worm gear. Sliding of the rollers themselves is small, 3 to 8 % of the surface speed, but the flanges of the plain bushings take the axial force of the worm in sliding contact. Depending on lubrication (friction coefficient 0.1 to 0.02) the calculated efficiency is 57 to 85 % at ratio 20 and 39 to 74 % at ratio 40 (rollers 3 × 3 mm). The sliding worm gear of the same catalogue reaches 85 to 88 % and 78 to 81 %. A smaller flange radius or a thin thrust bearing for the axial force improves this.
+
+## 5. Load in both directions and removal of backlash
+### 5.1 Main arrangement: slightly thicker rollers in one loop
+![Preload by thicker rollers](figures/fig5_oversize.png)
+
+The worm is undivided. One loop (4a) holds rollers of the nominal diameter; the other loop (4b) holds selected rollers that are a few µm thicker. Each tooth is squeezed by its own two rows, which removes the backlash and applies a preload. One row carries load in one direction and the other row in the opposite direction, and both use the whole worm. No moving adjustment part is needed.
+
+**Fitting [proposed]:** both loops are filled with the same rollers and the backlash at the wheel is measured. It is converted into roller diameter (about 1.1 µm at the pitch circle per µm of diameter), the preload is added, and the rollers of one loop are exchanged for a sorted set of that diameter. If wear produces play, a thicker set is fitted. If rollers of the wanted diameter group cannot be bought, both loops get the same rollers and one raceway of the worm is ground less, so that the two raceways stand closer together by the same amount. The effect is the same and no part is added.
+
+**Effect of the preload [calculated]:** the preload closes inside worm and teeth and puts no mean thrust on the bushings. The values are for a centre distance of 100 mm. The extra diameter is counted from the diameter at which the backlash just disappears.
+
+| Extra diameter | Ratio 40: preload, pressure, stiffness | Ratio 20: preload, pressure, stiffness |
+|---|---|---|
+| 0 µm | 0 N, 0 MPa, 2.8 N·m/arcsec | 0 N, 0 MPa, 1.0 N·m/arcsec |
+| 4 µm | 380 N, 1110 MPa, 16 N·m/arcsec | 170 N, 890 MPa, 6 N·m/arcsec |
+| 6 µm | 750 N, 1360 MPa, 21 N·m/arcsec | 340 N, 1100 MPa, 7 N·m/arcsec |
+| 10 µm | 1760 N, 1820 MPa, 29 N·m/arcsec | 820 N, 1490 MPa, 10 N·m/arcsec |
+
+Up to 6 µm the torque available at 2000 MPa is not reduced. At ratio 40 it falls from 8 µm on and is about half at 10 µm. The stiffness is that of the roller contacts alone near zero load, without the deformation of worm and wheel. Rollers entering and leaving the contact make the wheel deviate by about 1 to 2 arcsec at ratio 40 and 20 to 40 arcsec at ratio 20 (the example with 20 teeth). If the tooth errors are as large as the extra diameter, the preload differs greatly from tooth to tooth, so tooth accuracy matters.
+
+**Axial direction [proposed]:** thicker rollers remove only the play between worm and wheel. Axial play of the bushings still appears as backlash, so one flanged bushing is pushed axially until its clearance is right and is then clamped.
+
+### 5.2 Variant: one half of a divided worm shifted about the wheel axis and clamped
+![One bushing shifted and clamped](figures/fig7_clamp_en.png)
+
+The worm is divided at its throat and each half carries one roller loop. The raceways of the two loops face the throat and grip the wheel teeth from both sides, so one loop carries load in one direction and the other loop in the opposite direction. The bushing (7) of the fixed half (1) is fixed in the housing. The bushing of the adjustable half (2) sits in a block (8) that rests on an arc seat (10) centred on the wheel axis and is held by clamp bolts (9). Numerals in section 5.2 are those of Figure 7.
+
+**Condition:** the adjustable half must be supported by its own bushing in the shifted position and spin about its own axis. The variant does not work if both halves are rigidly tied to one shaft and one of them is tilted.
+
+**Adjustment [proposed]:** the bolts are loosened, the block is pushed along its seat with a set force, the worm is turned a few times, and the bolts are tightened while the force remains. The part moves only during adjustment. No bearing is added for it.
+
+**Contact is kept [calculated]:** turning the adjustable half together with its own spin axis about the wheel axis by δ is the same as turning the wheel by -δ, so the mesh is unchanged at every worm angle. At a = 100 mm, removing 20 µm of backlash takes 0.92 arcmin, which at the bushing (60 mm from the throat) is 27 µm along the worm and 16 µm away from the wheel. A straight seat along the tangent of the arc gives the same result; a straight seat parallel to the worm axis closes the teeth by 19.2 to 20.4 µm. If instead the adjustable half were tilted while tied to the shaft of the fixed half, the closing would vary between 20 and 33 µm in every worm turn.
+
+**End play [calculated]:** the tooth reactions push the two halves outward against the flanges of their bushings, so axial bushing clearance is removed together with the backlash and no thrust bearing is needed. In return the flanges carry the wheel reaction in sliding contact: at ratio 20 the efficiency is 57, 72 and 85 % for friction coefficients of 0.1, 0.05 and 0.02 (mean flange radius 20 mm).
+
+**Joint between the halves [proposed]:** a short pilot on the fixed half fits a bore in the adjustable half, and a tongue and slot on the end faces carry the torque. The joint must slide axially and allow a small tilt.
+
+**Variants [proposed]:** arc seat, sloped straight seat, straight seat parallel to the worm axis, or a block with slots only; pushing by screw, wedge, eccentric pin, spring or hydraulic pressure; spline, key, disc coupling, or a thin disc-shaped neck in a one-piece worm instead of the tongue; turning the adjustable half about the worm axis and locking it; two worms around the wheel, one of them shifted with its housing about the wheel axis and clamped.
+
+The figures in section 5.2 were calculated for rollers of 3 × 3 mm, a flank angle of 20° and a wrap of ±20°. At ratio 40 the efficiency for the same friction coefficients is 39, 56 and 74 %.
+
+## 6. Variants [proposed]
+1. **Removal of backlash:** see section 5.2 and the variants named there. In the main arrangement the preload may also be produced by machining the spacing of the two grooves or the tooth thickness differently instead of by different roller diameters.
+2. **Moving teeth:** if each tooth is a shoe that can turn about an axis parallel to the wheel axis and about the wheel radius, 4.5 to 5.3 of the 5.6 rollers per tooth carry load, against 1.1 to 2.0 with fixed teeth (rollers 3 × 3 mm) **[calculated]**. The torque rises about fivefold, at the price of one shoe and pivot per tooth. The rollers may also circulate inside the shoe.
+
+   ![Shoe variant](figures/fig6_shoe_assembly.png)
+3. **Rolling elements:** crowned, tapered, spherical or needle rollers, or balls, with or without spacers or a cage.
+4. **Return path:** holes drilled in the worm, grooves in a shaft inside the worm, channels in end caps, or a channel outside the worm.
+5. **Worm and wheel:** several starts, shaft angles other than 90°, sector wheels, internal meshing.
+6. **Support:** plain bushings, thrust bearings or rolling bearings.
+7. **Several worms:** two or more equal worms around one wheel, driven together, to raise stiffness and torque.
+8. **Combined drive:** a direct-drive motor is also fitted to the wheel. For fast turning the worm is withdrawn along the wheel radius and the motor turns the table; for milling, indexing and holding the worm is engaged again and carries the load. Emptying the rollers without withdrawing the worm, or uncoupling by a clutch, is included.
+
+## 7. Example dimensions
+### 7.1 Ratio 40, centre distance 100 mm [geometry only; strength of teeth and threads not examined]
+| Item | Value |
+|---|---|
+| Centre distance / wheel pitch radius / worm throat radius | 100 / 75 / 25 mm |
+| Teeth, worm starts | 40, 1 |
+| Flank angle, wrap | 15°, ±15° |
+| Rollers | 2 mm diameter, 6 mm long |
+| Tooth thickness (pitch line / tip) | 4.0 / 2.1 mm |
+| Tooth width | ±16° around the worm |
+| Number of rollers | about 300 per row |
+| Preload | rollers of one row 4 to 6 µm thicker than the diameter at which the backlash disappears |
+
+The parts are one wheel, one worm, two end caps, a cover, two bushings, a clamp and the rollers. Ratio 20 with 3 × 9 mm rollers needs fewer rollers, about 190 per row.
+
+### 7.2 First prototype: wheel 320 mm, one worm [calculated, not built]
+![Prototype dimensions](figures/fig9_prototype.png)
+
+The dimensions suit needle rollers that are on sale (4 mm diameter, 11.8 mm long, flat ends, 100Cr6). The contact length of a roller is assumed to be 10.4 mm. Coordinates of tooth flank and worm raceway are in `points/`. Numerals in the figure: 1 worm, 2 wheel, 3 end cap, 4 flanged bushing, 5 and 6 roller rows, 7 return slots, 8 cover.
+
+| Item | Value |
+|---|---|
+| Centre distance, ratio, teeth, worm starts | 200 mm, 20:1, 40, 2 |
+| Wheel outside / pitch diameter / width | 320 / 296 / 56 mm |
+| Worm pitch radius at the throat, body length | 52, 92 mm |
+| Flank angle, wrap, angle of the tooth around the worm | 16°, ±15°, ±28° |
+| Tooth thickness (pitch / tip) | 7.07 / 3.3 mm |
+| Return path | 4 slots of 4.2 × 12.2 mm |
+| Rollers | about 195 in each of 4 loops |
+| Preload | raceways 12 µm closer together |
+
+- **Torque:** about 850 N·m at 2000 MPa, about 18 % less with random tooth errors of ±3 µm.
+- **Life:** line-contact formula of ISO 281, about 6.3 million wheel revolutions at 500 N·m and 1.5 million at 1000 N·m (90 %).
+- **Speed:** wheel 33 rpm at the catalogue limit of 4 m/s for roller guides.
+- **Teeth:** nominal bending stress at the root about 55 MPa at 2000 N·m, without stress concentration.
+- **Circuits:** one per start and flank, so four. All rollers of a groove travel the same way, so circuits cannot share a return path.
+
+### 7.3 Larger size for roughing without a clamp [calculated]
+Deflection at the cut was estimated for 5 kN at a radius of 400 mm (2000 N·m). The axial support of the worm was assumed to have 1500 N/µm at a centre distance of 200 mm; table bearing and servo are not included.
+
+| Arrangement | Torque at which the other roller row lifts off | Deflection |
+|---|---|---|
+| Wheel 320 mm, 1 worm (section 7.2) | 330 to 1410 N·m | 67 to 78 µm |
+| Wheel 280 mm, 2 worms | 830 to 2940 N·m | 35 to 44 µm |
+| Wheel 420 mm, 1 worm, rollers 6 × 18 mm | 1550 to 5320 N·m | 21 to 25 µm |
+
+The ranges are for an extra diameter (or closer spacing) of 0.2 to 0.4 % of the roller diameter. With about half the support stiffness (700 N/µm) the deflection is about 1.4 times as large. The 420 mm wheel carries about 3500 N·m at 2000 MPa; for manufacture its rollers have to be matched to a size on sale. Whether the raceways suffer false brinelling when the table stands still under vibration has to be tested.
+
+## 8. Method and limits
+Worm and wheel are rigid and only the rollers deform (two contacts, Palmgren's formula). Tooth strength and life were estimated only for the size in section 7.2. The relief of the worm raceway depends only on the position on the worm, so the raceway is the envelope of the tooth. The two surfaces of section 7.2 agreed within about 2 µm in a separate 3-D motion calculation. **Deformation of shaft and bushings, edge stress, temperature, noise and vibration were not calculated, and nothing has been tested.** Balls were given a contact angle of 45° and a groove conformity of 0.54. The tooth flank is the best shape found from several starting points, not a proven optimum; the torque varies by about 10 % with the search. The geometry agreed with a separate 3-D closest-point calculation within 0.3 µm and the capacity with a separate simple calculation within 1 %.
+
+## 9. Related prior art
+Hourglass worms with balls returned through the worm body are disclosed in US3468179A, US4006646A, CN1039090A, CN2429687Y, CN2495852Y and CN212297433U. WO2006082934A1 states that rollers may be used instead of balls in such a worm, and DE102012001065B3 discloses a worm with recirculating rollers or barrels and an external return channel, including an hourglass variant. Separate circuits for the two load directions are disclosed, with balls, in DE102013007462A1 (two worm sections, shim adjustment) and JP7450307B1 (return on the wheel side). CN105889421B discloses a separator wheel that spaces the balls. For backlash adjustment, split worms whose parts are shifted axially or rotated relative to each other (US5237886A, CN1039090A, CN102734389A, DE2117520C3), hourglass worms divided by load direction (CN113153979B, CN113175497B), a split wheel whose halves are rotated relative to each other about the wheel axis (US5934144A) and displacement of a whole cam toward the follower wheel (US6324943B1) are known. In contrast, this document describes tapered teeth made in one piece with the wheel, each of whose two inclined flanks is in line contact with its own row of cylindrical rollers, both rows recirculating separately through an hourglass worm that is either one piece or two halves on a common shaft. Backlash is removed by turning one half about the worm axis and locking it, by selecting different roller diameters for the two rows (main arrangement), by moving the worm toward the wheel in this arrangement, or by shifting one roller circuit together with its own bushing along an arc about the wheel axis and clamping it there. Variants with teeth formed as shoes pivoting about two axes to share the load, and with rollers recirculating inside such a shoe, are also described. US4651586A discloses roller carriers that turn about a radial axis of the wheel.
+
+Catalogue: Winsmith D-90 Type DE, https://www.winsmith.com/wp-content/uploads/D90_TYPE_DE_Catalog_190I-2.pdf
