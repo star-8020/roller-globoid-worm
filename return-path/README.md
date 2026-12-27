@@ -4,6 +4,8 @@
 
 **English summary.** Proposed main arrangement: the worm stays in one piece and has straight return slots running from end face to end face. Only the two turns, from raceway to slot and back, are moved into two end caps that are fixed to the worm and rotate with it, like the end plates of a linear roller guide. The turning channel is cut into the inner face of the cap as an open channel, and the end face of the worm closes it. One cap is taken off to fill in the rollers. Two alternatives are also described: a stationary return channel in the cover outside the worm, and a bored worm sleeve on a separate shaft with the return slots cut from the bore. Not built.
 
+2026-12-27 추가: 상세 형상은 [../end-cap](../end-cap/)에 있다. 끝면을 평평하게 자르지 않고 길만 파는 모양으로 바꿨다. / The detailed design is in [../end-cap](../end-cap/).
+
 ## 왜 바꾸나
 처음 안은 방향 전환부가 한 덩어리 웜 속에 숨어 있어 공구가 닿지 않고 조립도 어렵다.
 

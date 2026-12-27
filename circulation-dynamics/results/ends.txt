@@ -1,0 +1,12 @@
+(158, 12, 15.0) flow=0.7627 force=1.01 low1=0.275 low10=0.715 slip_pct=3.43 use45=0.1083 drag=0.1872 Fmean=7.407 F99=101.5 Fmax=122 lipmax=67.91 gapmax=31.93
+(162, 12, 15.0) flow=0.8559 force=1.011 low1=0.225 low10=0.715 slip_pct=3.74 use45=0.1244 drag=0.2082 Fmean=8.13 F99=111.5 Fmax=122.9 lipmax=68.06 gapmax=19.65
+(158, 20, 15.0) flow=0.761 force=1.01 low1=0.195 low10=0.715 slip_pct=1.208 use45=0.04412 drag=0.09938 Fmean=4.245 F99=79.5 Fmax=101.5 lipmax=55.22 gapmax=31.59
+(162, 20, 15.0) flow=0.8545 force=1.01 low1=0.195 low10=0.715 slip_pct=1.578 use45=0.05356 drag=0.1085 Fmean=4.551 F99=82.5 Fmax=102.9 lipmax=55.5 gapmax=23.45
+(158, 12, 60.0) flow=0.7817 force=1.029 low1=0.235 low10=0.705 slip_pct=1.358 use45=0.05246 drag=0.125 Fmean=5.426 F99=69.5 Fmax=98.52 lipmax=41.18 gapmax=21.57
+(162, 12, 60.0) flow=0.8653 force=1.033 low1=0.265 low10=0.715 slip_pct=2.544 use45=0.09372 drag=0.1628 Fmean=6.953 F99=71.5 Fmax=112.9 lipmax=57.35 gapmax=13.02
+(158, 20, 60.0) flow=0.7726 force=1.035 low1=0.195 low10=0.725 slip_pct=0.6623 use45=0.0301 drag=0.06924 Fmean=3.297 F99=54.5 Fmax=105.3 lipmax=34.63 gapmax=27.44
+(162, 20, 60.0) flow=0.8595 force=1.034 low1=0.205 low10=0.715 slip_pct=0.7272 use45=0.03819 drag=0.08652 Fmean=4.131 F99=67.5 Fmax=90 lipmax=37.88 gapmax=22.39
+(162, 12, -660.0) flow=0.9998 force=1.026 low1=0.245 low10=0.715 slip_pct=3.57 use45=0.07612 drag=0.2152 Fmean=15.51 F99=130.5 Fmax=232.8 lipmax=60.71 gapmax=8.467
+(162, 12, 660.0) flow=0.9966 force=1.033 low1=0.275 low10=0.715 slip_pct=2.768 use45=0.0665 drag=0.1925 Fmean=15.07 F99=117.5 Fmax=228.9 lipmax=51.41 gapmax=6.868
+(162, 20, -660.0) flow=0.9661 force=1.032 low1=0.195 low10=0.685 slip_pct=3.774 use45=0.07804 drag=0.2219 Fmean=16.31 F99=141.5 Fmax=267.9 lipmax=60.61 gapmax=9.751
+(162, 20, 660.0) flow=0.9806 force=1.033 low1=0.215 low10=0.675 slip_pct=2.235 use45=0.05002 drag=0.1992 Fmean=16.37 F99=126.5 Fmax=233.6 lipmax=52.44 gapmax=7.45

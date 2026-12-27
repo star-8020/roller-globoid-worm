@@ -1,0 +1,12 @@
+('cycle', 158, 765.0) Fmax 245 F99 100 lipmax 63 gapmax 24.0 drag 0.180
+('cycle', 158, -765.0) Fmax 371 F99 136 lipmax 155 gapmax 37.9 drag 0.259
+('cycle', 162, 765.0) Fmax 286 F99 106 lipmax 77 gapmax 18.5 drag 0.196
+('cycle', 154, 765.0) Fmax 312 F99 98 lipmax 75 gapmax 39.5 drag 0.174
+('sudden', 158, 765.0) Fmax 188 F99 58 lipmax 63 gapmax 14.0 drag 0.052
+('sudden', 158, -765.0) Fmax 191 F99 56 lipmax 45 gapmax 14.9 drag 0.052
+('sudden', 162, 765.0) Fmax 163 F99 54 lipmax 50 gapmax 10.9 drag 0.054
+('sudden', 154, 765.0) Fmax 170 F99 54 lipmax 47 gapmax 24.5 drag 0.051
+('rocking', 158, 765.0) Fmax 96 F99 22 lipmax 19 gapmax 38.7 drag 0.028
+('rocking', 158, -765.0) Fmax 82 F99 16 lipmax 14 gapmax 29.4 drag 0.023
+('rocking', 162, 765.0) Fmax 70 F99 20 lipmax 24 gapmax 15.7 drag 0.023
+('rocking', 154, 765.0) Fmax 91 F99 20 lipmax 22 gapmax 55.0 drag 0.026

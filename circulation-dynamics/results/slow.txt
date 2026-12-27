@@ -1,0 +1,17 @@
+ends 0.000 mm: hardest pressed roller 2220 N, 1961 MPa
+ends 0.012 mm: hardest pressed roller 2430 N, 2052 MPa
+ends 0.020 mm: hardest pressed roller 2742 N, 2179 MPa
+130 0.0 15.0 play=171.8 flow=1.034 force=0.6541 slip_pct=0.9212 use45=0.0009549 drag=0.01345 Fmean=0.3614 F99=2.5 Fmax=83.2 lipmax=10.76 gapmax=89.52
+140 0.0 15.0 play=122.2 flow=0.7532 force=1.018 slip_pct=0.5846 use45=0.0005221 drag=0.01637 Fmean=0.4014 F99=4.5 Fmax=80.92 lipmax=17.27 gapmax=65.04
+148 0.0 15.0 play=90.18 flow=0.7089 force=1.041 slip_pct=0.3519 use45=0.0005018 drag=0.01805 Fmean=0.4006 F99=3.5 Fmax=79.55 lipmax=17.55 gapmax=50.95
+154 0.0 15.0 play=66.18 flow=0.715 force=1.056 slip_pct=0.8038 use45=0.01501 drag=0.1506 Fmean=6.012 F99=58.5 Fmax=71.96 lipmax=40.77 gapmax=44.04
+154 0.012 15.0 play=66.18 flow=0.7065 force=1.046 slip_pct=1.658 use45=0.0628 drag=0.1003 Fmean=4.142 F99=39.5 Fmax=65.15 lipmax=21.39 gapmax=46.39
+154 0.012 60.0 play=66.18 flow=0.7752 force=1.007 slip_pct=0.2456 use45=0.002641 drag=0.0144 Fmean=1.067 F99=13.5 Fmax=75.77 lipmax=13.15 gapmax=36.32
+162 0.012 15.0 play=28.66 flow=0.8754 force=1.044 slip_pct=1.71 use45=0.07172 drag=0.1595 Fmean=6.322 F99=44.5 Fmax=48.5 lipmax=26.2 gapmax=19.69
+162 0.012 60.0 play=28.66 flow=0.8645 force=1.033 slip_pct=1.245 use45=0.05922 drag=0.07439 Fmean=3.553 F99=34.5 Fmax=54.42 lipmax=30.51 gapmax=12.96
+154 0.02 15.0 play=66.18 flow=0.7025 force=1.042 slip_pct=0.7201 use45=0.02722 drag=0.09446 Fmean=4.018 F99=30.5 Fmax=65.09 lipmax=19.54 gapmax=44.22
+154 0.02 60.0 play=66.18 flow=0.7708 force=1.018 slip_pct=0.3355 use45=0.001785 drag=0.0138 Fmean=1.037 F99=15.5 Fmax=74.32 lipmax=19.41 gapmax=32.28
+162 0.02 15.0 play=28.66 flow=0.8733 force=1.039 slip_pct=1.218 use45=0.03463 drag=0.1074 Fmean=4.501 F99=36.5 Fmax=42.72 lipmax=21.72 gapmax=23.47
+162 0.02 60.0 play=28.66 flow=0.8614 force=1.032 slip_pct=0.2876 use45=0.01088 drag=0.03544 Fmean=1.937 F99=21.5 Fmax=45.56 lipmax=12.93 gapmax=22.75
+154 0.0 60.0 play=66.18 flow=0.7779 force=1.025 slip_pct=0.2408 use45=0.001572 drag=0.02215 Fmean=0.9917 F99=13.5 Fmax=72.17 lipmax=14.41 gapmax=27.25
+162 0.0 60.0 play=28.66 flow=0.8751 force=1.032 slip_pct=0.325 use45=0.007525 drag=0.05708 Fmean=2.514 F99=36.5 Fmax=56.13 lipmax=30.11 gapmax=13.37
