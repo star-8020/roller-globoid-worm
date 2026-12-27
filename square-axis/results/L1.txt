@@ -1,0 +1,12 @@
+Ro58 z1=1 5x15.8    z2=30 tap 0.15 | n 4.2 (min 2) T 1391 / 970 rpm 25 | a 189 worm r 34-58 x 56 loss 10.6 room 8.7
+Ro58 z1=1 5x15.8    z2=34 tap 0.15 | n 5.0 (min 3) T 1610 / 1209 rpm 22 | a 194 worm r 34-59 x 58 loss 11.8 room 5.7
+Ro58 z1=1 5x15.8    z2=38 tap 0.15 | n 5.3 (min 3) T 1773 / 1362 rpm 20 | a 193 worm r 34-58 x 56 loss 13.1 room 2.8
+Ro58 z1=1 4x13.8    z2=30 tap 0.15 | n 5.1 (min 3) T 1107 / 768 rpm 24 | a 194 worm r 36-58 x 57 loss 10.6 room 11.8
+Ro58 z1=1 4x13.8    z2=34 tap 0.15 | n 5.4 (min 3) T 1276 / 963 rpm 22 | a 192 worm r 36-58 x 51 loss 11.9 room 8.1
+Ro58 z1=1 4x13.8    z2=38 tap 0.15 | n 6.2 (min 4) T 1399 / 955 rpm 20 | a 194 worm r 35-57 x 54 loss 12.7 room 5.7
+Ro64 z1=1 5x15.8    z2=30 tap 0.15 | n 4.8 (min 3) T 1571 / 1128 rpm 22 | a 199 worm r 39-64 x 57 loss 11.5 room 9.7
+Ro64 z1=1 5x15.8    z2=34 tap 0.15 | n 5.1 (min 3) T 1724 / 1337 rpm 20 | a 199 worm r 39-64 x 60 loss 13.1 room 4.3
+Ro64 z1=1 5x15.8    z2=38 tap 0.15 | n 5.7 (min 4) T 1895 / 1347 rpm 18 | a 193 worm r 37-63 x 54 loss 14.4 room 2.1
+Ro64 z1=1 4x13.8    z2=30 tap 0.15 | n 5.2 (min 3) T 1225 / 951 rpm 22 | a 197 worm r 41-64 x 58 loss 11.9 room 11.9
+Ro64 z1=1 4x13.8    z2=34 tap 0.15 | n 6.0 (min 4) T 1439 / 1048 rpm 19 | a 199 worm r 41-64 x 59 loss 13.2 room 8.6
+Ro64 z1=1 4x13.8    z2=38 tap 0.15 | n 6.7 (min 5) T 1567 / 1181 rpm 18 | a 196 worm r 41-63 x 54 loss 14.6 room 5.3

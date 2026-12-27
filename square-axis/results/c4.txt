@@ -1,0 +1,8 @@
+Ro60 z1=2 2r4x9.8   z2=36 tap 0.20 | n 11.7 (min 8) T 1543 / 1158 rpm 41 | a 191 worm r 34-59 x 53 loss 6.6 room 2.7
+Ro60 z1=2 2r4x9.8   z2=40 tap 0.20 | n 13.2 (min 8) T 1749 / 1320 rpm 36 | a 193 worm r 35-60 x 53 loss 7.2 room 0.7
+Ro70 z1=2 2r4x9.8   z2=36 tap 0.20 | n 14.1 (min 8) T 1858 / 1362 rpm 35 | a 202 worm r 43-70 x 54 loss 7.5 room 3.1
+Ro70 z1=2 2r4x9.8   z2=40 tap 0.20 | n 15.2 (min 10) T 2133 / 1620 rpm 31 | a 204 worm r 44-69 x 56 loss 8.5 room 0.8
+Ro80 z1=2 2r4x9.8   z2=36 tap 0.20 | n 15.4 (min 10) T 2172 / 1524 rpm 29 | a 214 worm r 55-80 x 57 loss 9.1 room 2.0
+Ro80 z1=2 2r4x9.8   z2=40 tap 0.20 | n 16.4 (min 10) T 2432 / 1906 rpm 27 | a 212 worm r 52-79 x 57 loss 9.6 room 0.9
+Ro70 z1=2 2r3x9.8   z2=40 tap 0.20 | n 19.0 (min 14) T 1861 / 1518 rpm 30 | a 203 worm r 45-70 x 54 loss 8.7 room 1.6
+Ro70 z1=2 2r3x9.8   z2=44 tap 0.20 | n 20.8 (min 14) T 2077 / 1675 rpm 28 | a 203 worm r 43-70 x 58 loss 9.4 room 0.2

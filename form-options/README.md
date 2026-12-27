@@ -1,4 +1,6 @@
-# 비교 중인 치형 안 다섯 가지 (휠 320 mm)
+# 먼저 비교한 치형 안 다섯 가지 (휠 320 mm)
+
+**이어진 비교:** 직각 축의 안 F부터 L까지는 [square-axis/](../square-axis/)에 있고, 첫 시제품 후보는 그 가운데 K와 L로 줄였다. *The comparison continues in [square-axis/](../square-axis/); the candidates are now K and L.*
 
 2026-12-27. 가공과 조립을 쉽게 하려고 간단히 계산하고 3D로 그린 안이다. 어느 것도 정하지 않았고, 만들거나 시험하지 않았다. 기준은 [웜 축을 3.4° 기울인 치형](../tooth-form/)과 [처음 치형](../step/)이다.
 

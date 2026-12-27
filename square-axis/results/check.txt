@@ -1,0 +1,61 @@
+Output of the commands in README.md, run again on 2026-12-27 before publishing. Teeth rigid unless noted. In conv.py F is F-42 (42 teeth) and F36 is F; J and G count roller pairs.
+
+## fin.py (preload 8 um, bending included)
+F T 2457/1868 n 8.7 K 130 rest 11.9 rpm 34.1 D 199 L 114
+K T 1676/1351 n 8.7 K 139 rest 14.1 rpm 30.8 D 137 L 109
+E T 1636/1078 n 5.5 K 84 rest 7.8 rpm 38.7 D 138 L 110
+G T 3524/2914 n 22.7 K 87 rest 37.7 rpm 30.1 D 202 L 118
+J T 1994/1474 n 16.7 K 117 rest 27.2 rpm 30.7 D 140 L 113
+
+## lc.py (L1-5 is form L)
+L1-4 T 1278/870 n 5.9 min 3 K 120 rest 9.9 rpm 21.8 D 115 L 102
+L1-5 T 1389/1079 n 6.9 min 4 K 119 rest 11.4 rpm 19.9 D 113 L 109
+L1-1 T 1716/1182 n 5.4 min 3 K 98 rest 8.1 rpm 21.6 D 117 L 116
+L3-4 T 1513/1056 n 7.5 min 5 K 125 rest 12.0 rpm 19.2 D 113 L 108
+
+## step/conv.py
+K [  0.  151.5  -5.5] [0.15 0.98 0.08] -20.3 19.7 T 1218/1542 N m, loaded rollers 5/7.6, above 30 % 3/5.3, rollers facing teeth 53 p5 1246 Fx 10 Fy -2 Fz -1 kN
+J [  0.  150.1  -6.8] [0.19 0.98 0.1 ] -18.0 20.1 T 1329/1901 N m, loaded rollers 5/7.6, above 30 % 3/5.1, rollers facing teeth 48 p5 1495 Fx 12 Fy -3 Fz -2 kN
+F36 [  0.  151.4  -8.5] [0.21 0.98 0.07] -19.8 20.5 T 629/2428 N m, loaded rollers 5/7.6, above 30 % 1/5.7, rollers facing teeth 42 p5 2059 Fx 16 Fy -4 Fz -2 kN
+F [  0.  148.   -5.8] [0.03 1.   0.07] -21.1 20.5 T 2165/2933 N m, loaded rollers 5/9.1, above 30 % 5/6.7, rollers facing teeth 52 p5 2424 Fx 19 Fy -1 Fz -3 kN
+G [  0.  148.3  -5.2] [0.04 1.   0.06] -21.6 21.5 T 2652/3509 N m, loaded rollers 8/10.7, above 30 % 5/7.2, rollers facing teeth 61 p5 2952 Fx 23 Fy -1 Fz -3 kN
+H [  0.  140.7  -4.2] [ 0.06 -1.    0.05] -22.2 20.9 T 1767/2571 N m, loaded rollers 4/7.3, above 30 % 4/6.2, rollers facing teeth 51 p5 1824 Fx 18 Fy 1 Fz 2 kN
+E [  0. 148.   0.] [ 0.27  0.96 -0.05] -20.0 20.0 T 607/1312 N m, loaded rollers 2/4.5, above 30 % 1/3.4, rollers facing teeth 32 p5 637 Fx 9 Fy -2 Fz -1 kN
+
+## step/cL.py
+0.25 T 680/1175 N m, loaded rollers 4/6.1, above 30 % 1/3.9, rollers facing teeth 40 p5 779
+0.12 T 831/1210 N m, loaded rollers 4/6.3, above 30 % 2/4.0, rollers facing teeth 40 p5 861
+0.07 T 805/1220 N m, loaded rollers 4/6.1, above 30 % 2/4.0, rollers facing teeth 40 p5 857
+
+## shift.py
+E 0.0 T 607/1312 N m, loaded rollers 2/4.5, above 30 % 1/3.4, rollers facing teeth 32 p5 637
+E 0.01 T 621/1270 N m, loaded rollers 3/4.5, above 30 % 2/3.3, rollers facing teeth 32 p5 671
+E 0.03 T 664/1079 N m, loaded rollers 2/4.0, above 30 % 1/2.5, rollers facing teeth 32 p5 701
+E -0.01 T 601/1211 N m, loaded rollers 2/4.5, above 30 % 1/3.1, rollers facing teeth 32 p5 615
+E -0.03 T 561/988 N m, loaded rollers 2/4.0, above 30 % 1/2.7, rollers facing teeth 32 p5 601
+F36 0.0 T 629/2428 N m, loaded rollers 5/7.6, above 30 % 1/5.7, rollers facing teeth 42 p5 2059
+F36 0.01 T 1140/2071 N m, loaded rollers 5/7.2, above 30 % 3/5.0, rollers facing teeth 42 p5 1752
+F36 0.03 T 1023/1372 N m, loaded rollers 4/5.1, above 30 % 2/3.2, rollers facing teeth 42 p5 1092
+F36 -0.01 T 374/2064 N m, loaded rollers 1/7.3, above 30 % 1/5.2, rollers facing teeth 42 p5 1702
+F36 -0.03 T 345/1170 N m, loaded rollers 1/5.6, above 30 % 1/2.9, rollers facing teeth 42 p5 873
+J 0.0 T 1329/1901 N m, loaded rollers 5/7.6, above 30 % 3/5.1, rollers facing teeth 48 p5 1495
+J 0.01 T 1215/1596 N m, loaded rollers 5/7.1, above 30 % 2/4.0, rollers facing teeth 48 p5 1294
+J 0.03 T 736/990 N m, loaded rollers 3/4.5, above 30 % 1/2.5, rollers facing teeth 48 p5 769
+J -0.01 T 1226/1657 N m, loaded rollers 5/7.5, above 30 % 2/4.7, rollers facing teeth 48 p5 1281
+J -0.03 T 370/909 N m, loaded rollers 3/5.7, above 30 % 0/2.4, rollers facing teeth 48 p5 580
+K 0.0 T 1218/1542 N m, loaded rollers 5/7.6, above 30 % 3/5.3, rollers facing teeth 53 p5 1246
+K 0.01 T 1055/1290 N m, loaded rollers 5/7.0, above 30 % 2/4.1, rollers facing teeth 53 p5 1081
+K 0.03 T 630/811 N m, loaded rollers 3/4.5, above 30 % 2/2.8, rollers facing teeth 53 p5 669
+K -0.01 T 662/1283 N m, loaded rollers 5/7.3, above 30 % 1/4.7, rollers facing teeth 53 p5 1030
+K -0.03 T 328/680 N m, loaded rollers 3/5.3, above 30 % 0/2.5, rollers facing teeth 53 p5 502
+L 0.0 T 680/1175 N m, loaded rollers 4/6.1, above 30 % 1/3.9, rollers facing teeth 40 p5 779
+L 0.01 T 593/949 N m, loaded rollers 3/5.4, above 30 % 1/2.9, rollers facing teeth 40 p5 650
+L 0.03 T 408/612 N m, loaded rollers 1/3.4, above 30 % 1/2.0, rollers facing teeth 40 p5 444
+L -0.01 T 608/1066 N m, loaded rollers 3/5.9, above 30 % 2/4.0, rollers facing teeth 40 p5 735
+L -0.03 T 272/542 N m, loaded rollers 2/4.1, above 30 % 1/1.9, rollers facing teeth 40 p5 292
+
+## kt3.py 1 <factor>
+1.0 T2000 1581/1246 n 8.7 K 128 rest 13.7
+0.85 T2000 1305/1071 n 14.3 K 106 rest 25.2
+0.7 T2000 1162/1009 n 18.0 K 109 rest 33.3
+0.5 T2000 1134/896 n 19.7 K 103 rest 31.7
