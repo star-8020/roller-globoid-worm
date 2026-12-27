@@ -1,0 +1,4 @@
+n=150 rpm=-660 torque=765 flow_mm_per_rad=29.4845 loaded=1.571 slip_pct=3.058 drag=0.1877 Fmean=17.57 F99=151 Fmax=1122.5 gapmean=27.178 gapmax=51.786 pen=-0.0401 force_N=1853
+n=158 rpm=660 torque=-500 flow_mm_per_rad=27.9507 loaded=2.079 slip_pct=2.584 drag=0.1597 Fmean=12.68 F99=138 Fmax=852.6 gapmean=6.505 gapmax=11.884 pen=-0.0505 force_N=1187
+n=162 rpm=-660 torque=765 flow_mm_per_rad=27.3045 loaded=2.473 slip_pct=3.233 drag=0.3533 Fmean=32.54 F99=158 Fmax=935.8 gapmean=5.759 gapmax=9.484 pen=-0.0422 force_N=2795
+n=162 rpm=660 torque=765 flow_mm_per_rad=27.5909 loaded=2.676 slip_pct=1.761 drag=0.2359 Fmean=17.56 F99=165 Fmax=849.2 gapmean=5.797 gapmax=9.052 pen=-0.0411 force_N=2957

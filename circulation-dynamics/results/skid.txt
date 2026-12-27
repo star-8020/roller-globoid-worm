@@ -1,0 +1,12 @@
+(12, -200.0, 660.0, {}) flow=1.013 noload=0.01909 slip_pct=4.052 use45=0.1095 drag=0.1868 Fmean=14.1 F99=104.5 Fmax=226.1
+(12, -300.0, 660.0, {}) flow=1.008 noload=0.02577 slip_pct=4.552 use45=0.1254 drag=0.1865 Fmean=14.46 F99=106.5 Fmax=274.7
+(12, -400.0, 660.0, {}) flow=1.001 noload=0.03644 slip_pct=5.626 use45=0.1677 drag=0.1842 Fmean=14.19 F99=108.5 Fmax=219.6
+(12, -500.0, 660.0, {}) flow=0.9493 noload=0.05124 slip_pct=6.978 use45=0.2141 drag=0.1843 Fmean=15.36 F99=120.5 Fmax=265.4
+(12, -600.0, 660.0, {}) flow=0.8823 noload=0.07344 slip_pct=10.51 use45=0.3322 drag=0.1889 Fmean=16.3 F99=126.5 Fmax=302.6
+(12, -765.0, 330.0, {}) flow=0.7573 noload=0.3472 slip_pct=10.46 use45=0.2735 drag=0.0559 Fmean=6.545 F99=57.5 Fmax=179.1
+(12, -765.0, 200.0, {}) flow=0.878 noload=0.3857 slip_pct=3.802 use45=0.1057 drag=0.03011 Fmean=3.199 F99=38.5 Fmax=97.61
+(16, -765.0, 660.0, {}) flow=1.01 noload=0.0208 slip_pct=4.623 use45=0.1356 drag=0.1844 Fmean=14.11 F99=104.5 Fmax=224.1
+(20, -765.0, 660.0, {}) flow=1.022 noload=0.001903 slip_pct=2.768 use45=0.0686 drag=0.1882 Fmean=14.15 F99=110.5 Fmax=238.7
+(24, -765.0, 660.0, {}) flow=1.028 noload=0 slip_pct=2.212 use45=0.04768 drag=0.188 Fmean=14.22 F99=117.5 Fmax=234.7
+(12, -765.0, 660.0, {'cover': 1.0}) flow=1.051 noload=0.3454 slip_pct=9.233 use45=0.3344 drag=0.1601 Fmean=11.41 F99=95.5 Fmax=221.7
+(12, -765.0, 660.0, {'mu_t': 0.08}) flow=0.593 noload=0.3402 slip_pct=34.07 use45=0.57 drag=0.2456 Fmean=22.99 F99=167.5 Fmax=351.8

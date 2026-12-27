@@ -1,0 +1,9 @@
+evenly spaced 4.6 mm: 1 %: 0.42  10 %: 0.69 of the mean
+(146, 60.0) play=98.18 force=1.029 low1=0.285 low10=0.685 noload=0.001046 drag=0.01926 F99=14.5
+(152, 60.0) play=74.18 force=1.028 low1=0.285 low10=0.685 noload=0.001826 drag=0.02015 F99=16.5
+(155, 60.0) play=62.18 force=1.049 low1=0.385 low10=0.695 noload=6.077e-05 drag=0.02105 F99=17.5
+(162, 60.0) play=28.66 force=1.052 low1=0.535 low10=0.725 noload=0 drag=0.143 F99=104.5
+(146, 660.0) play=98.18 force=0.9495 low1=0.485 low10=0.675 noload=0 drag=0.1709 F99=97.5
+(152, 660.0) play=74.18 force=0.9918 low1=0.515 low10=0.685 noload=0 drag=0.1788 F99=118.5
+(155, 660.0) play=62.18 force=1.007 low1=0.515 low10=0.695 noload=0 drag=0.1868 F99=128.5
+(162, 660.0) play=28.66 force=1.03 low1=0.525 low10=0.695 noload=0 drag=0.197 F99=116.5

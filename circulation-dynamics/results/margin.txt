@@ -1,0 +1,12 @@
+150 15.0 765.0 1  play=82.18 flow=0.701 force=1.055 low1=0.215 low10=0.715 slip_pct=0.3771 use45=0.0004494 drag=0.01731 Fmean=0.4291 F99=3.5 Fmax=142.1 lipmax=12.99 gapmax=51.54
+150 15.0 765.0 2  play=82.18 flow=0.7189 force=1.054 low1=0.245 low10=0.705 slip_pct=0.1984 use45=0.0003906 drag=0.01723 Fmean=0.4429 F99=4.5 Fmax=139.8 lipmax=13.2 gapmax=48.89
+152 15.0 765.0 1  play=74.18 flow=0.6986 force=1.066 low1=0.345 low10=0.715 slip_pct=0.1425 use45=0.0003344 drag=0.01704 Fmean=0.4411 F99=4.5 Fmax=138.7 lipmax=12.01 gapmax=48.68
+152 15.0 765.0 2  play=74.18 flow=0.7055 force=1.066 low1=0.185 low10=0.715 slip_pct=0.1443 use45=0.0003044 drag=0.01834 Fmean=0.4486 F99=4.5 Fmax=139 lipmax=14.23 gapmax=49.03
+148 15.0 765.0 2  play=90.18 flow=0.7182 force=1.05 low1=0.145 low10=0.695 slip_pct=0.4139 use45=0.0004554 drag=0.01827 Fmean=0.4192 F99=3.5 Fmax=141.4 lipmax=29.04 gapmax=51.74
+148 6.0 765.0 1  play=90.18 flow=0.7228 force=1.067 low1=0.285 low10=0.715 slip_pct=0.5202 use45=0.0001342 drag=0.01969 Fmean=0.308 F99=1.5 Fmax=84.92 lipmax=10.33 gapmax=66.14
+148 -15.0 765.0 1  play=90.18 flow=0.6638 force=1.063 low1=0.515 low10=0.685 slip_pct=0.3289 use45=0.004613 drag=0.02718 Fmean=1.267 F99=6.5 Fmax=116.5 lipmax=13.72 gapmax=53.53
+148 15.0 -765.0 1  play=90.18 flow=0.6141 force=0.9948 low1=0.005 low10=0.005 slip_pct=1.856 use45=0.003214 drag=0.01095 Fmean=0.4629 F99=4.5 Fmax=136.5 lipmax=31.15 gapmax=67.55
+148 15.0 765.0 1 dry play=90.18 flow=0.6663 force=1.047 low1=0.005 low10=0.675 slip_pct=0.08236 use45=0.0004212 drag=0.04661 Fmean=1.183 F99=9.5 Fmax=131 lipmax=10.41 gapmax=51.68
+142 15.0 765.0 1 dry play=114.2 flow=0.6878 force=1.019 low1=0.005 low10=0.665 slip_pct=0.3324 use45=0.0002692 drag=0.03447 Fmean=0.689 F99=7.5 Fmax=131.4 lipmax=21.54 gapmax=55.4
+148 60.0 765.0 1 dry play=90.18 flow=0.6877 force=1.016 low1=0.005 low10=0.685 slip_pct=0.04811 use45=0.001384 drag=0.06606 Fmean=2.65 F99=39.5 Fmax=123.2 lipmax=24.35 gapmax=32.86
+142 6.0 765.0 1  play=114.2 flow=0.6791 force=1.056 low1=0.005 low10=0.695 slip_pct=0.4437 use45=0.0001192 drag=0.01874 Fmean=0.299 F99=1.5 Fmax=86.5 lipmax=11.8 gapmax=66.03
