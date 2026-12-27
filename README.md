@@ -6,6 +6,14 @@ A defensive publication of an hourglass worm gear in which two roller rows recir
 - 한국어: [DISCLOSURE.ko.md](DISCLOSURE.ko.md)
 - English: [DISCLOSURE.en.md](DISCLOSURE.en.md)
 
+## 첫 시제품 / First prototype: 휠 320 mm, 20:1
+![320 mm prototype](figures/fig9_prototype.png)
+
+![3D assembly](figures/fig10_assembly.png)
+
+STEP: [step/](step/) (배치 확인용 / for checking the layout only). 2026-12-27: 톱니 옆면 좌표와 토크를 고쳤습니다. Tooth flank coordinates and torque corrected.
+
+## 기본 구조 / Basic structure
 ![Assembly](figures/fig1_one_piece.png)
 
 **상태 / Status:** 형상과 하중 분담만 계산했고 시제품은 없습니다. Geometry and load sharing calculated only, no prototype.
@@ -24,7 +32,7 @@ python figures.py           # 그림 / drawings
 cd table                    # 테이블 크기 / table size
 PYTHONPATH=.. python sizing.py     # 토크, 강성, 수명, 처짐 / torque, stiffness, life, deflection
 PYTHONPATH=.. python check3d.py    # 3차원 확인 / independent 3-D check
-PYTHONPATH=.. python surfaces.py   # 시제품의 면 좌표와 확인 / prototype surfaces and check
+PYTHONPATH=.. python surfaces.py   # 시제품의 면 좌표와 확인 / prototype surfaces and check (이전 보정형, 좌표 파일을 덮어쓰지 않음 / earlier corrected version, does not write the point files)
 cd ../backlash
 python clamp.py             # 변형: 부싱을 옮겨 조정 / variant: shifting the bushing
 python thrust.py            # 부싱 턱 하중과 효율 / flange load and efficiency
@@ -36,4 +44,4 @@ The person disclosing this will not seek patents on it. Anyone may make and use 
 
 ## 라이선스 / Licence
 - 코드 / Code (`src/`): Apache-2.0, [LICENSE](LICENSE)
-- 문서, 그림, 좌표 / Text, figures, points: CC BY 4.0, [LICENSE-docs](LICENSE-docs)
+- 문서, 그림, 좌표, STEP / Text, figures, points, STEP: CC BY 4.0, [LICENSE-docs](LICENSE-docs)

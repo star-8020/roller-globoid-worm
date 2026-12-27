@@ -24,11 +24,5 @@ for t in np.radians(np.linspace(-16, 16, 641)):
     g = Tt*nf - Hf(np.stack([zz, np.clip(dep, R[0], R[-1])], -1)); g[~ok] = 9.; mn.append(np.nanmin(g)); touch = np.fmin(touch, g)
 inner = np.abs(np.degrees(Q)) < 14
 print("smallest gap over the whole mesh, um:", round(1e3*min(mn), 2), "| largest remaining gap of any worm strip at its best moment, um:", round(1e3*np.nanmax(np.nanmin(np.where(inner, touch, np.nan), axis=1)), 2), "| relief range", round(1e3*np.ptp(w)), "um")
-# export: tooth coordinates radial (from wheel axis), tangential (0 = tooth centre plane), axial; contact face of the +flank
-tp = sum(tooth(P, 11.8)[:2])/2; ZZ, RR = np.meshgrid(z, R, indexing="ij"); depth = a - np.sqrt((r1-RR)**2 - ZZ**2); Hx = H/np.cos(pa)
-Pm = np.stack([depth, Hx, ZZ], -1); du, dv = np.gradient(Pm, axis=0), np.gradient(Pm, axis=1); n = np.cross(du, dv); n /= np.linalg.norm(n, axis=-1, keepdims=True); n *= np.sign(n[..., 1:2])
-off = tp/2 + D/2/np.cos(pa); fl = Pm - n*D/2; fl[..., 1] += off
-np.savetxt("../../points/tooth_flank_points.csv", np.c_[fl.reshape(-1, 3), n.reshape(-1, 3)], delimiter=",", fmt="%.5f", header="radial_mm,tangential_mm,axial_mm,nr,nt,na  (one flank; the other: tangential -> -tangential, axial -> -axial)", comments="")
-q2, y2 = np.meshgrid(np.radians(np.linspace(-15, 15, 721)), np.linspace(-P.L/2, P.L/2, 5), indexing="ij"); Xw, Nw = ax(q2, y2); Xw = Xw + Nw*(relief(q2, y2, Nw) + D/2)[..., None]; Xw = rot(Xw, -i*q2) - O
-np.savetxt("../../points/worm_raceway_points.csv", np.c_[np.degrees(q2).ravel(), Xw.reshape(-1, 3)], delimiter=",", fmt="%.5f", header="wheel_angle_deg,x_along_worm_mm,y_mm,z_mm  (one raceway of one start, worm angle 0; pitch point of the roller row at tangential 0)", comments="")
-print("tooth pitch thickness", round(tp, 3), fl.reshape(-1, 3).min(0), fl.reshape(-1, 3).max(0))
+# The earlier point export was removed: its tooth flank was shifted sideways instead of turned about the wheel axis (up to 0.3 mm wrong).
+# points/ now holds the uncorrected 20:1 surfaces of the STEP models.
