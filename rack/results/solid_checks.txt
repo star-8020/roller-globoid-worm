@@ -1,0 +1,20 @@
+worm    2.9 deg, rack moved 0.4 mm: common volume 0.0000 mm3
+worm   51.6 deg, rack moved 6.3 mm: common volume 0.0000 mm3
+worm  137.5 deg, rack moved 16.8 mm: common volume 0.0000 mm3
+worm raised  0.20 mm: common volume with rack 0.0000 mm3
+worm raised  1.00 mm: common volume with rack 0.0000 mm3
+worm raised  3.00 mm: common volume with rack 0.0000 mm3
+worm raised  6.00 mm: common volume with rack 0.0000 mm3
+worm raised 10.00 mm: common volume with rack 0.0000 mm3
+worm raised 16.00 mm: common volume with rack 0.0000 mm3
+worm raised 24.00 mm: common volume with rack 0.0000 mm3
+rollers on each worm track [151, 151, 151, 151] within the wrap [41, 41, 30, 30]
+least distance between neighbours 0.106
+least distance between the two rows of one groove 4.14
+free gap roller to body, um, sample of 8 : rack -0.0 -0.0  worm -0.0 0.0
+worm raised  0.00 mm with its rollers: least gap roller-rack -0.0 um (50 rollers)
+worm raised  0.50 mm with its rollers: least gap roller-rack 11.1 um (50 rollers)
+worm raised  1.00 mm with its rollers: least gap roller-rack 23.0 um (50 rollers)
+worm raised  3.00 mm with its rollers: least gap roller-rack 77.0 um (50 rollers)
+worm raised  8.00 mm with its rollers: least gap roller-rack 413.3 um (50 rollers)
+worm raised 14.00 mm with its rollers: least gap roller-rack 1308.9 um (50 rollers)

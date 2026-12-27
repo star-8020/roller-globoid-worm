@@ -1,0 +1,80 @@
+4x11.8, rho 40, lead 44, 2 starts: lead angle 9.93 deg, axial pitch 22.0, tooth 6.69 at pitch / 3.64 tip / 9.96 root; roller pitch 4.76
+   teeth 5; loaded rollers mean 67.0 min 66 (per tooth 13.4); load per roller 2309 N, approach 12.6 um
+   thrust at 2000 MPa: even sharing 147 kN, with stretch and bending 125 kN (weakest 123)
+   4 m/s: 941 rpm, 0.69 m/s = 41 m/min; torque per 10 kN 70.0 N m; worm OD 91, core dia 68
+   mesh loss only: drive 96 %, back-drive 95 %; radial force / thrust 0.24; side force / thrust 0.18
+   stiffness of one row at 10 kN: contacts 9598 N/um, with bodies 5077 N/um (free end)
+   random tooth error +-3 um: mean 124, lowest 5 % 115 kN;   random tooth error +-5 um: mean 125, lowest 5 % 111 kN;   random tooth error +-10 um: mean 110, lowest 5 % 87 kN;
+wrap  rollers/tooth  thrust/tooth kN  block width  side height above pitch line  lowered from above (flank normal)  radial/thrust
+  20     6.0      13.1      31.5       2.4  yes (+0.176)  0.27
+  30     8.9      19.6      46.1       5.4  yes (+0.126)  0.26
+  40    11.9      26.2      59.3       9.4  yes (+0.073)  0.25
+  45    13.4      29.4      65.2      11.7  yes (+0.045)  0.24
+  50    14.9      32.7      70.6      14.3  yes (+0.017)  0.24
+  60    17.9      39.3      79.8      20.0  no (-0.040)  0.22
+  75    22.3      49.1      89.1      29.6  no (-0.122)  0.20
+  90    26.8      58.9      92.2      40.0  no (-0.195)  0.17
+speed along roller relative to its middle [0.878 0.909 0.939 0.97  1.    1.03  1.061 1.091 1.122]
+slip at one contact, % of rolling speed [-6.1 -4.6 -3.  -1.5  0.   1.5  3.   4.6  6.1]
+turn of the normal, deg [ 1.44  1.04  0.67  0.33  0.   -0.31 -0.6  -0.87 -1.13]
+sliding along the roller axis, %  [-0. -0.  0. -0. -0. -0. -0. -0. -0.]
+5x15.8, rho 48, lead 56, 2 starts: lead angle 10.52 deg, axial pitch 28.0, tooth 8.59 at pitch / 4.50 tip / 12.89 root; roller pitch 6.03
+   teeth 4; loaded rollers mean 50.9 min 50 (per tooth 12.7); load per roller 3941 N, approach 15.8 um
+   thrust at 2000 MPa: even sharing 191 kN, with stretch and bending 171 kN (weakest 168)
+   4 m/s: 782 rpm, 0.73 m/s = 44 m/min; torque per 10 kN 89.1 N m; worm OD 111, core dia 80
+   mesh loss only: drive 96 %, back-drive 96 %; radial force / thrust 0.25; side force / thrust 0.19
+   stiffness of one row at 10 kN: contacts 9472 N/um, with bodies 4570 N/um (free end)
+   random tooth error +-3 um: mean 171, lowest 5 % 161 kN;   random tooth error +-5 um: mean 168, lowest 5 % 155 kN;   random tooth error +-10 um: mean 160, lowest 5 % 142 kN;
+single start: lead angle 5.00 deg, axial pitch 22.0, tooth 6.82 at pitch / 3.76 tip / 10.09 root; roller pitch 4.78
+   teeth 5; loaded rollers mean 66.0 min 65 (per tooth 13.2); load per roller 2309 N, approach 12.6 um
+   thrust at 2000 MPa: even sharing 147 kN, with stretch and bending 125 kN (weakest 123)
+   4 m/s: 951 rpm, 0.35 m/s = 21 m/min; torque per 10 kN 35.0 N m; worm OD 91, core dia 68
+   mesh loss only: drive 92 %, back-drive 91 %; radial force / thrust 0.24; side force / thrust 0.09
+   stiffness of one row at 10 kN: contacts 9546 N/um, with bodies 5112 N/um (free end)
+   random tooth error +-3 um: mean 124, lowest 5 % 114 kN;   random tooth error +-5 um: mean 125, lowest 5 % 110 kN;   random tooth error +-10 um: mean 109, lowest 5 % 85 kN;
+short, three teeth: lead angle 9.93 deg, axial pitch 22.0, tooth 6.69 at pitch / 3.64 tip / 9.96 root; roller pitch 4.76
+   teeth 3; loaded rollers mean 40.2 min 40 (per tooth 13.4); load per roller 2309 N, approach 12.6 um
+   thrust at 2000 MPa: even sharing 88 kN, with stretch and bending 84 kN (weakest 83)
+   4 m/s: 941 rpm, 0.69 m/s = 41 m/min; torque per 10 kN 70.0 N m; worm OD 91, core dia 68
+   mesh loss only: drive 96 %, back-drive 95 %; radial force / thrust 0.24; side force / thrust 0.18
+   stiffness of one row at 10 kN: contacts 6088 N/um, with bodies 2915 N/um (free end)
+   random tooth error +-3 um: mean 83, lowest 5 % 77 kN;   random tooth error +-5 um: mean 81, lowest 5 % 73 kN;   random tooth error +-10 um: mean 73, lowest 5 % 63 kN;
+4 starts: lead angle 19.30 deg, axial pitch 22.0, tooth 6.24 at pitch / 3.19 tip / 9.51 root; roller pitch 4.69
+   teeth 5; loaded rollers mean 71.0 min 70 (per tooth 14.2); load per roller 2309 N, approach 12.6 um
+   thrust at 2000 MPa: even sharing 149 kN, with stretch and bending 128 kN (weakest 126)
+   4 m/s: 901 rpm, 1.32 m/s = 79 m/min; torque per 10 kN 140.1 N m; worm OD 91, core dia 68
+   mesh loss only: drive 98 %, back-drive 98 %; radial force / thrust 0.26; side force / thrust 0.35
+   stiffness of one row at 10 kN: contacts 9201 N/um, with bodies 4548 N/um (free end)
+   random tooth error +-3 um: mean 127, lowest 5 % 119 kN;   random tooth error +-5 um: mean 128, lowest 5 % 115 kN;   random tooth error +-10 um: mean 115, lowest 5 % 92 kN;
+flank angle 10: lead angle 9.93 deg, axial pitch 22.0, tooth 6.77 at pitch / 4.72 tip / 8.96 root; roller pitch 4.77
+   teeth 5; loaded rollers mean 66.8 min 66 (per tooth 13.4); load per roller 2309 N, approach 12.6 um
+   thrust at 2000 MPa: even sharing 150 kN, with stretch and bending 128 kN (weakest 126)
+   4 m/s: 941 rpm, 0.69 m/s = 41 m/min; torque per 10 kN 70.0 N m; worm OD 91, core dia 68
+   mesh loss only: drive 96 %, back-drive 96 %; radial force / thrust 0.16; side force / thrust 0.18
+   stiffness of one row at 10 kN: contacts 9826 N/um, with bodies 4831 N/um (free end)
+   random tooth error +-3 um: mean 127, lowest 5 % 118 kN;   random tooth error +-5 um: mean 128, lowest 5 % 114 kN;   random tooth error +-10 um: mean 113, lowest 5 % 90 kN;
+wrap  rollers/tooth  thrust/tooth kN  block width  side height above pitch line  lowered from above (flank normal)  radial/thrust
+  20     5.9      13.3      31.6       2.4  yes (+0.095)  0.18
+  30     8.9      20.0      46.2       5.4  yes (+0.051)  0.17
+  40    11.9      26.6      59.4       9.4  yes (+0.005)  0.16
+  45    13.4      29.9      65.4      11.7  no (-0.018)  0.16
+  50    14.9      33.3      70.8      14.3  no (-0.040)  0.16
+  60    17.8      39.9      80.0      20.0  no (-0.085)  0.15
+  75    22.3      49.9      89.3      29.6  no (-0.147)  0.13
+  90    26.7      59.9      92.4      40.0  no (-0.198)  0.11
+flank angle 20: lead angle 9.93 deg, axial pitch 22.0, tooth 6.58 at pitch / 2.54 tip / 10.91 root; roller pitch 4.74
+   teeth 5; loaded rollers mean 67.3 min 66 (per tooth 13.5); load per roller 2309 N, approach 12.6 um
+   thrust at 2000 MPa: even sharing 144 kN, with stretch and bending 122 kN (weakest 120)
+   4 m/s: 941 rpm, 0.69 m/s = 41 m/min; torque per 10 kN 70.0 N m; worm OD 90, core dia 68
+   mesh loss only: drive 96 %, back-drive 95 %; radial force / thrust 0.33; side force / thrust 0.18
+   stiffness of one row at 10 kN: contacts 9109 N/um, with bodies 5117 N/um (free end)
+   random tooth error +-3 um: mean 121, lowest 5 % 112 kN;   random tooth error +-5 um: mean 122, lowest 5 % 108 kN;   random tooth error +-10 um: mean 106, lowest 5 % 83 kN;
+wrap  rollers/tooth  thrust/tooth kN  block width  side height above pitch line  lowered from above (flank normal)  radial/thrust
+  20     6.0      12.8      31.4       2.4  yes (+0.256)  0.36
+  30     9.0      19.2      45.9       5.4  yes (+0.201)  0.35
+  40    12.0      25.6      59.1       9.4  yes (+0.139)  0.34
+  45    13.5      28.8      65.0      11.7  yes (+0.107)  0.33
+  50    15.0      32.0      70.4      14.3  yes (+0.074)  0.32
+  60    17.9      38.4      79.6      20.0  yes (+0.006)  0.31
+  75    22.4      48.0      88.8      29.6  no (-0.096)  0.27
+  90    26.9      57.6      91.9      40.0  no (-0.190)  0.24
