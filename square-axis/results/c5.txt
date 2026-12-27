@@ -1,0 +1,4 @@
+Ro70 z1=2 3x11.8    z2=42 tap 0.18 | n 9.1 (min 5) T 1334 / 1083 rpm 29 | a 207 worm r 48-68 x 55 loss 9.0 room 5.2
+Ro70 z1=2 3x11.8    z2=48 tap 0.18 | n 11.0 (min 8) T 1585 / 1352 rpm 24 | a 209 worm r 50-70 x 57 loss 10.5 room 2.6
+Ro70 z1=2 4x13.8    z2=38 tap 0.18 | n 7.3 (min 5) T 1574 / 1186 rpm 32 | a 206 worm r 46-68 x 55 loss 8.0 room 4.9
+Ro70 z1=2 4x13.8    z2=42 tap 0.18 | n 8.1 (min 5) T 1790 / 1422 rpm 28 | a 206 worm r 47-70 x 56 loss 9.1 room 1.4

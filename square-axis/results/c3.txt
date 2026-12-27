@@ -1,0 +1,16 @@
+Ro70 z1=2 2r4x7.8   z2=36 tap 0.15 | n 14.1 (min 8) T 1574 / 1149 rpm 34 | a 203 worm r 46-69 x 53 loss 7.7 room 6.4
+Ro70 z1=2 2r4x7.8   z2=40 tap 0.15 | n 14.8 (min 8) T 1807 / 1423 rpm 30 | a 206 worm r 48-70 x 52 loss 8.7 room 3.6
+Ro70 z1=2 2r4x11.8  z2=36 tap 0.15 | n 13.3 (min 8) T 2180 / 1633 rpm 35 | a 201 worm r 41-70 x 51 loss 7.5 room 3.7
+Ro70 z1=2 2r4x11.8  z2=40 tap 0.15 | n 16.0 (min 10) T 2442 / 1883 rpm 31 | a 199 worm r 40-70 x 56 loss 8.3 room 1.0
+Ro70 z1=2 5x15.8    z2=32 tap 0.15 | n 5.4 (min 3) T 1692 / 1254 rpm 38 | a 202 worm r 46-70 x 51 loss 6.9 room 6.5
+Ro70 z1=2 5x15.8    z2=36 tap 0.15 | n 6.0 (min 4) T 1912 / 1398 rpm 33 | a 203 worm r 47-70 x 54 loss 7.9 room 3.0
+Ro70 z1=2 2r3x9.8   z2=40 tap 0.15 | n 18.8 (min 12) T 1899 / 1525 rpm 31 | a 204 worm r 44-70 x 52 loss 8.3 room 4.7
+Ro70 z1=2 2r3x9.8   z2=44 tap 0.15 | n 20.9 (min 12) T 2077 / 1703 rpm 28 | a 200 worm r 44-70 x 55 loss 9.4 room 1.6
+Ro70 z1=2 2r4x7.8   z2=36 tap 0.25 | n 13.0 (min 8) T 1557 / 1218 rpm 33 | a 206 worm r 48-69 x 54 loss 7.9 room 3.7
+Ro70 z1=2 2r4x7.8   z2=40 tap 0.25 | n 15.1 (min 10) T 1752 / 1433 rpm 30 | a 207 worm r 48-70 x 55 loss 8.8 room 1.2
+Ro70 z1=2 2r4x11.8  z2=36 tap 0.25 | n 15.3 (min 10) T 2101 / 1648 rpm 34 | a 202 worm r 41-70 x 59 loss 7.7 room -0.1
+Ro70 z1=2 2r4x11.8  z2=40 tap 0.25 | n 15.8 (min 10) T 2386 / 1831 rpm 32 | a 201 worm r 40-70 x 58 loss 8.3 room -2.0
+Ro70 z1=2 5x15.8    z2=32 tap 0.25 | n 5.3 (min 3) T 1625 / 1182 rpm 38 | a 205 worm r 46-69 x 55 loss 7.0 room 4.2
+Ro70 z1=2 5x15.8    z2=36 tap 0.25 | n 5.9 (min 4) T 1857 / 1392 rpm 34 | a 204 worm r 46-70 x 53 loss 7.9 room 0.5
+Ro70 z1=2 2r3x9.8   z2=40 tap 0.25 | n 18.8 (min 14) T 1857 / 1509 rpm 30 | a 205 worm r 45-70 x 54 loss 8.6 room 1.2
+Ro70 z1=2 2r3x9.8   z2=44 tap 0.25 | n 21.2 (min 14) T 1987 / 1575 rpm 29 | a 203 worm r 42-69 x 58 loss 9.1 room -0.4

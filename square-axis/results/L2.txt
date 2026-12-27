@@ -1,0 +1,8 @@
+Ro52 z1=1 4x11.8    z2=34 tap 0.15 | n 5.2 (min 3) T 988 / 685 rpm 24 | a 191 worm r 32-51 x 53 loss 10.4 room 9.4
+Ro52 z1=1 4x11.8    z2=38 tap 0.15 | n 5.7 (min 4) T 1133 / 828 rpm 22 | a 191 worm r 33-52 x 51 loss 11.8 room 6.3
+Ro58 z1=1 4x11.8    z2=36 tap 0.15 | n 5.6 (min 3) T 1159 / 888 rpm 20 | a 196 worm r 38-58 x 55 loss 12.7 room 7.7
+Ro58 z1=1 4x11.8    z2=42 tap 0.15 | n 7.0 (min 5) T 1393 / 1087 rpm 17 | a 196 worm r 38-58 x 56 loss 14.9 room 3.4
+Ro70 z1=1 4x13.8    z2=36 tap 0.15 | n 6.8 (min 5) T 1621 / 1340 rpm 17 | a 206 worm r 47-70 x 58 loss 15.3 room 6.5
+Ro70 z1=1 4x13.8    z2=40 tap 0.15 | n 7.2 (min 5) T 1778 / 1445 rpm 15 | a 205 worm r 47-69 x 55 loss 16.8 room 4.2
+Ro70 z1=1 5x15.8    z2=32 tap 0.15 | n 5.2 (min 3) T 1811 / 1311 rpm 19 | a 205 worm r 45-70 x 57 loss 13.5 room 6.8
+Ro52 z1=1 4x13.8    z2=32 tap 0.15 | n 4.8 (min 3) T 1057 / 780 rpm 26 | a 188 worm r 32-52 x 49 loss 10.0 room 9.5
