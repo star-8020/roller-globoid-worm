@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RGW 320 · 롤러 순환 3D 검토</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.55 "Segoe UI","Malgun Gothic",sans-serif;color:#142937;background:#edf2f5}main{max-width:1440px;margin:auto;padding:24px}header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:25px;letter-spacing:-1px;margin:0 0 2px}small,.muted{color:#526b7d;font-size:13px}header b{font-size:13px;letter-spacing:2px;color:#00685d}section{display:grid;grid-template-columns:1fr 296px;margin:18px 0 0;border-radius:12px;overflow:hidden;background:#fff;border:1px solid #d4e0e6}.viewport{position:relative;min-height:470px;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#273f51,#0c1e2b);color:#d0e1ea}.viewport canvas{width:100%;height:100%;position:absolute;touch-action:none;cursor:grab;display:block}.overlay{position:absolute;top:16px;left:18px;pointer-events:none}.legend{position:absolute;bottom:12px;left:18px;display:flex;gap:16px;flex-wrap:wrap;font-size:12px;pointer-events:none}i{display:inline-block;width:9px;height:9px;background:var(--c);border-radius:50%;margin-right:5px}button,select{font:inherit;font-weight:600;background:white;color:inherit;padding:7px 12px;border:1px solid #c1d1db;border-radius:6px;cursor:pointer}button:hover{background:#edf6f6}button.on{background:#066a65;border-color:#066a65;color:white}button.on:hover{background:#00534e}aside{padding:21px}h2{font-size:16px;margin:0 0 10px}dl{border-top:1px solid #e0e7eb;margin:14px 0;padding:6px 0}dt{float:left;clear:both;margin:7px 0;color:#526b7d}dd{text-align:right;margin:7px 0;font-weight:650;font-variant-numeric:tabular-nums}.group{display:flex;gap:7px;flex-wrap:wrap}.group button{font-size:13px;padding:5px 9px}.status{background:#e7f5f2;padding:12px;border-radius:7px;color:#165b54;font-size:13px}.warn{font-size:12px;color:#845415;margin-top:9px}article{padding:18px 22px;margin:12px 0;border:1px solid #d4e0e6;border-radius:12px;background:white}input{accent-color:#057268;cursor:pointer;flex:1;min-width:130px}#chart{width:100%;height:95px;display:block;cursor:crosshair}footer{font-size:12px;color:#526b7d}a{color:inherit}#err{margin:100px 30px;color:#ffeac0}#value{min-width:130px;text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:760px){main{padding:11px}section{grid-template-columns:1fr}.viewport{min-height:370px}aside{padding:14px}h1{font-size:21px}article{padding:14px}}
+</style>
+<main><header><div><b>RGW 320 &nbsp; / &nbsp; 20 ∶ 1</b><h1>장구형 웜의 롤러 순환</h1></div>
+<div class="group"><button id="reset">등각 보기</button><button id="side">축 방향</button><button id="front">정면</button><button id="zoom">전환부 확대</button></div></header>
+<section><div class="viewport"><canvas id="scene"></canvas><div class="overlay">드래그 회전　·　휠 확대　·　Shift + 드래그 이동</div><div id="err"></div>
+<div class="legend"><span><i style="--c:#4dcbcc"></i>하중 구간</span><span><i style="--c:#ffad5b"></i>전환부</span><span><i style="--c:#aac5e7"></i>회수로</span><span><i style="--c:#ff617e"></i>추적 롤러</span></div></div>
+<aside><div class="row"><h2>순환 회로</h2><select id="loop" aria-label="회로 선택"><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option value="all">전체</option></select></div>
+<dl><dt>전체 롤러</dt><dd id="ct"></dd><dt>하중 구간 평균</dt><dd id="load"></dd><dt>검증한 최소 여유</dt><dd id="min"></dd></dl>
+<h2>추적 롤러</h2>
+<dl><dt>현재 위치</dt><dd id="loc"></dd><dt>다음 롤러까지 호길이</dt><dd id="pitch"></dd><dt>두 롤러의 분리 하한</dt><dd id="sep"></dd></dl>
+<div class="status">웜에 고정된 좌표에서 계산한 위치와 축 방향입니다. 전체 보기에서는 A1을 추적합니다.</div>
+<div class="warn">표시용 보간 · 롤러만 표시 · 실제 구동 속도와 접촉 하중은 반영하지 않았습니다.</div></aside></section>
+<article><div class="row"><button class="on" id="play">재생</button><button id="reverse">정방향</button><input type="range" aria-label="순환 위치" min="0" max="1" step=".0001" id="phase" value="0"><span id="value"></span></div>
+<div class="row" style="margin-top:16px"><b>순환 위치별 롤러 피치 (mm)</b><small>그래프를 클릭하면 해당 위치로 이동합니다.</small></div><canvas id="chart"></canvas></article>
+<footer><span>Ø4 × 11.8 mm · C0.2　 /　원본 STEP에서 경로와 자세를 재계산</span><span><a href="https://github.com/star-8020/roller-globoid-worm">star-8020 / roller-globoid-worm</a>　·　<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></footer></main>
+<script>
+const data=/*TRACKS*/null, $=s=>document.getElementById(s), cv=$('scene'), gl=cv.getContext('webgl2',{antialias:true});
+let yaw=.63,tilt=-.38,z=1,dx=0,dy=0,offset=0,dir=1,playing=false,drag=null,dirty=true,focus=false;
+const keys=()=> $('loop').value==='all'?Object.keys(data.loops):[$('loop').value], active=()=>data.loops[keys()[0]];
+const region=x=>x<data.load?0:x>=154&&x<=170?2:1;
+const colors=[[.18,.76,.76],[1,.61,.25],[.64,.77,.91],[1,.24,.39]];
+const label=['하중 구간','전환부','회수로'];
+function sample(l,t){const v=l.track, f=((t%l.count)+l.count)%l.count*16, i=Math.floor(f)%v.length,a=v[i],b=v[(i+1)%v.length],r=f-Math.floor(f);return a.map((x,j)=>j==6&&b[j]<x?x:x+r*(b[j]-x))}
+function shader(t,s){const a=gl.createShader(t);gl.shaderSource(a,s);gl.compileShader(a);if(!gl.getShaderParameter(a,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(a));return a}
+let prog,nverts;
+function setup(){
+ prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,`#version 300 es
+ layout(location=0) in vec3 v; layout(location=1) in vec3 n;
+ uniform vec3 p,u,clr,center; uniform vec2 angle,shift,sc;
+ out vec3 col;
+ vec3 view(vec3 a){float c=cos(angle.x),s=sin(angle.x),c2=cos(angle.y),s2=sin(angle.y);float h=a.x*s+a.y*c;return vec3(a.x*c-a.y*s,a.z*c2-h*s2,h*c2+a.z*s2);}
+ void main(){vec3 b=normalize(u);vec3 a=normalize(cross(abs(b.z)<.9?vec3(0,0,1):vec3(0,1,0),b));mat3 rot=mat3(a,cross(b,a),b);vec3 w=view(rot*v+p-center);vec3 nn=view(rot*n);
+ gl_Position=vec4(w.xy*sc+shift,-w.z/350.,1.);
+ vec3 light=normalize(vec3(-.3,.7,.73));float h=pow(max(0.,dot(nn,normalize(light+vec3(0,0,1)))),26.);
+ col=clr*(.44+.55*max(0.,dot(light,nn))+.12*nn.z)+.31*h;}`));
+ gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,`#version 300 es
+ precision mediump float;in vec3 col;out vec4 color;void main(){color=vec4(col,1.);}`));
+ gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error('WebGL link');gl.useProgram(prog);
+ const v=[],ring=[[0,-5.9],[1.8,-5.9],[2,-5.7],[2,5.7],[1.8,5.9],[0,5.9]];
+ for(let j=0;j<5;j++){let dr=ring[j+1][0]-ring[j][0],dh=ring[j+1][1]-ring[j][1],d=Math.hypot(dr,dh);
+ for(let i=0;i<24;i++)for(let [ii,jj] of [[0,0],[1,0],[1,1],[0,0],[1,1],[0,1]]){
+ let t=Math.PI*(i+ii)/12,c=Math.cos(t),s=Math.sin(t),[r,h]=ring[j+jj];v.push(c*r,s*r,h,c*dh/d,s*dh/d,-dr/d)}}
+ nverts=v.length/6;gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(v),gl.STATIC_DRAW);
+ for(let i=0;i<2;i++){gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,3,gl.FLOAT,false,24,i*12)}
+ gl.enable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);
+}
+function size(el){let d=Math.min(devicePixelRatio||1,2),w=Math.round(el.clientWidth*d),h=Math.round(el.clientHeight*d);if(w!==el.width||h!==el.height){el.width=w;el.height=h}return d}
+function graph(l){
+ const a=$('chart'),d=size(a),g=a.getContext('2d'),w=a.width/d,h=a.height/d;g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);
+ const v=l.track,lo=Math.floor(Math.min(...v.map(x=>x[7]))*2)/2,hi=Math.ceil(Math.max(...v.map(x=>x[7]))*2)/2+.02;
+ const X=f=>40+(w-46)*f,Y=t=>h-11-(h-22)*(t-lo)/(hi-lo);
+ g.font='11px Segoe UI, sans-serif';for(let t=lo;t<=hi;t+=.5){g.fillStyle='#516678';g.fillText(t.toFixed(1),3,Y(t)+4);g.fillStyle='#dee6eb';g.fillRect(40,Y(t),w-46,1)}
+ g.lineWidth=2;let col=-1;v.forEach((a,i)=>{const j=region(a[6]);if(col!=j){if(i)g.stroke();g.beginPath();g.strokeStyle=['#007d80','#cf610c','#5077ab'][j];g.moveTo(X(i/v.length),Y(a[7]));col=j}g.lineTo(X(i/v.length),Y(a[7]))});g.stroke();
+ const f=offset/l.count;g.fillStyle='#d8325e';g.fillRect(X(f),2,2,h-4);g.beginPath();g.arc(X(f),Y(sample(l,offset)[7]),4,0,7);g.fill()
+}
+function draw(){
+ const l=active(),k=keys(),v=sample(l,offset);$('ct').textContent=k.reduce((n,key)=>n+data.loops[key].count,0)+' 개';$('load').textContent=k.reduce((n,key)=>n+data.loops[key].slots,0).toFixed(1)+' 개';
+ $('min').textContent=data.gap.toFixed(3)+' mm';$('loc').textContent=label[region(v[6])];$('pitch').textContent=v[7].toFixed(3)+' mm';$('sep').textContent=v[8].toFixed(3)+' mm';$('phase').value=offset/l.count;$('value').textContent='순환 '+(offset/l.count*100).toFixed(1)+' %';graph(l);
+ if(!gl)return;size(cv);const w=cv.width,h=cv.height;gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ const loc=s=>gl.getUniformLocation(prog,s),scale=Math.min(w,h)/155*z;
+ gl.uniform2f(loc('sc'),2*scale/w,2*scale/h);gl.uniform2f(loc('shift'),dx,dy);gl.uniform2f(loc('angle'),yaw,tilt);
+ gl.uniform3fv(loc('center'),focus?v.slice(0,3):[0,0,0]);
+ const P=loc('p'),U=loc('u'),C=loc('clr');
+ for(let key of k){let loop=data.loops[key];for(let i=0;i<loop.count;i++){
+ const a=sample(loop,i+offset);gl.uniform3fv(P,a.slice(0,3));gl.uniform3fv(U,a.slice(3,6));gl.uniform3fv(C,colors[i==0&&loop===l?3:region(a[6])]);gl.drawArrays(gl.TRIANGLES,0,nverts)}}
+}
+function reset(y=.63,t=-.38){yaw=y;tilt=t;dx=dy=0;z=1;focus=false;dirty=true}
+$('reset').onclick=()=>reset();$('front').onclick=()=>reset(0,0);$('side').onclick=()=>reset(1.5708,0);
+$('zoom').onclick=()=>{reset(.15,-.1);playing=false;$('play').textContent='재생';offset=active().track.findIndex(v=>v[6]>=146)/16;z=3.5;focus=true};
+$('loop').onchange=()=>{offset=0;reset()};$('phase').oninput=e=>{offset=+e.target.value*active().count;dirty=true};
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'일시정지':'재생'};$('reverse').onclick=()=>{dir=-dir;$('reverse').textContent=dir==1?'정방향':'역방향'};
+$('chart').onclick=e=>{offset=active().count*Math.max(0,Math.min(1,(e.offsetX-40)/($('chart').clientWidth-46)));dirty=true};
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};cv.onpointermove=e=>{if(!drag)return;let x=e.clientX-drag[0],y=e.clientY-drag[1];if(e.shiftKey){dx+=2*x/cv.clientWidth;dy-=2*y/cv.clientHeight}else{yaw+=x*.008;tilt+=y*.008}drag=[e.clientX,e.clientY];dirty=true};
+cv.onpointerup=cv.onpointercancel=()=>drag=null;
+cv.onwheel=e=>{e.preventDefault();z=Math.max(.45,Math.min(10,z*Math.exp(-e.deltaY*.001)));dirty=true};
+if(gl)setup();else $('err').textContent='WebGL 2를 활성화하면 3D 형상을 볼 수 있습니다. 아래 피치 그래프는 계속 사용할 수 있습니다.';
+window.onresize=()=>dirty=true;
+let last=0;function frame(t){if(playing){let n=active().count;offset=(offset+dir*Math.min(60,t-last)*.005+n)%n;dirty=true}last=t;if(dirty){draw();dirty=false}requestAnimationFrame(frame)}requestAnimationFrame(frame);
+</script></html>
