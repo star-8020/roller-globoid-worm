@@ -1,0 +1,12 @@
+roller thicker than zero backlash by, um | approach in each row, um | N per roller | MPa | preload along the axis, kN | contact stiffness of both rows, N/um
+2 | 1.0 | 139 | 490 | 8.6 | 18155
+4 | 2.0 | 300 | 721 | 18.5 | 19608
+6 | 3.0 | 471 | 903 | 29.1 | 20512
+8 | 4.0 | 648 | 1059 | 40.1 | 21178
+800 MPa: even sharing 22.9 kN; with stretch 20.4 kN
+1000 MPa: even sharing 35.7 kN; with stretch 31.8 kN
+1200 MPa: even sharing 51.4 kN; with stretch 45.7 kN
+1500 MPa: even sharing 80.3 kN; with stretch 71.2 kN
+2000 MPa: even sharing 142.8 kN; with stretch 126.2 kN
+nominal bending at the tooth root at 2000 MPa 179 MPa
+worm track 719 mm; rollers per circuit about 203

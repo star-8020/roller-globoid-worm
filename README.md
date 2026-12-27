@@ -34,6 +34,7 @@ STEP body checks are separate and sampled. Working contacts need an elastic mode
 - [end-cap/](end-cap/): 엔드캡의 상세 형상, STEP, 가공과 조립 순서 / detailed end cap with STEP, machining and assembly order
 - [circulation-dynamics/](circulation-dynamics/): 롤러 순환을 시간 순서로 계산한 결과와 영상 / time-stepped roller circulation, with video
 - [form-options/](form-options/): 비교 중인 치형 안 다섯 가지와 STEP / five tooth form options under comparison, with STEP
+- [rack/](rack/): 웜휠 대신 웜을 감싸는 오목한 랙을 구동하는 직선 이송 형태, STEP / linear drive with a concave rack that wraps the worm instead of a wheel, with STEP
 - [grinder/](grinder/): 기어비 20:1로 웜과 휠을 가는 연삭기 구상, 그림과 영상, 첫 실험 도면 / grinder concept, pictures, video and first test drawings (Korean)
 
 ## 계산 다시 하기 / Reproduce
@@ -61,5 +62,5 @@ python thrust.py            # 부싱 턱 하중과 효율 / flange load and effi
 The person disclosing this will not seek patents on it. Anyone may make and use it. No rights under patents of others are granted.
 
 ## 라이선스 / Licence
-- 코드 / Code (`src/`, `circulation/`, `tests/`, `tooth-form/src/`, `roller-lip/calc/`, `return-path/*.py`, `end-cap/src/`, `circulation-dynamics/src/`): Apache-2.0, [LICENSE](LICENSE)
+- 코드 / Code (`src/`, `circulation/`, `tests/`, `tooth-form/src/`, `roller-lip/calc/`, `return-path/*.py`, `end-cap/src/`, `circulation-dynamics/src/`, `rack/src/`): Apache-2.0, [LICENSE](LICENSE)
 - 문서, 그림, 좌표, STEP / Text, figures, points, STEP: CC BY 4.0, [LICENSE-docs](LICENSE-docs)
