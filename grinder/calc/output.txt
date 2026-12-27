@@ -1,0 +1,120 @@
+== strips.py
+exact: which strip makes the flank, deg
+ [15.  15.  15.  15.   7.5 14.8 15.  15.  15.  15.  15. ]
+full envelope (818, 1211, 5.7)
+one pin q=15 23.204256003638513 (143, 289, 2.3)
+hump by z [(np.float64(-9.8), np.float64(0.7)), (np.float64(-9.0), np.float64(2.8)), (np.float64(-8.1), np.float64(6.0)), (np.float64(-7.3), np.float64(9.8)), (np.float64(-6.5), np.float64(13.9)), (np.float64(-5.7), np.float64(17.7)), (np.float64(-4.9), np.float64(20.8)), (np.float64(-4.1), np.float64(22.8)), (np.float64(-3.3), np.float64(23.2)), (np.float64(-2.4), np.float64(21.6)), (np.float64(-1.6), np.float64(17.7)), (np.float64(-0.8), np.float64(10.9)), (np.float64(0.0), np.float64(0.9)), (np.float64(0.8), np.float64(0.0)), (np.float64(1.6), np.float64(0.0)), (np.float64(2.4), np.float64(0.0)), (np.float64(3.3), np.float64(0.0)), (np.float64(4.1), np.float64(0.0))]
+2 places [8.25] resid 5.68 (710, 1045, 5.5)
+3 places [3.75 9.75] resid 3.04 (824, 1114, 5.7)
+4 places [ 5.25  9.   12.  ] resid 0.97 (768, 1190, 5.7)
+== places.py
+(15, 10.5, 6) 2.8 (757, 1154, 5.7)
+(15, 6) 9.1 (352, 905, 4.8)
+(15, 12, 9) 5.3 (613, 930, 5.2)
+(15, 12, 9, 6) 1.5 (752, 1177, 5.7)
+(15, 10, 5) 2.8 (789, 1140, 5.6)
+(15, 9) 5.3 (618, 947, 5.2)
+(15, 8) 6.0 (742, 1064, 5.5)
+(15, 9.75, 3.75) 3.0 (824, 1114, 5.7)
+(15, 9, 3) 3.4 (818, 1076, 5.6)
+(15, 11, 7, 3) 1.7 (764, 1161, 5.6)
+(15, 6, -3) 9.1 (342, 900, 4.8)
+place error
+1 um: mean/min torque 738.0 668
+2 um: mean/min torque 728.0 634
+3 um: mean/min torque 679.0 559
+5 um: mean/min torque 631.0 535
+== pin_diameter.py
+worm 0 pin 4 | simply shifted: -0.00..-0.00 um | shift -0.00 um, tilt -0.00, -0.00 mrad: -0.00..0.00 um
+worm 0 pin 6 | simply shifted: -0.35..-0.00 um | shift -0.01 um, tilt 0.00, 1.83 mrad: -0.08..0.05 um
+worm 0 pin 8 | simply shifted: -0.70..-0.00 um | shift -0.02 um, tilt 0.01, 3.67 mrad: -0.16..0.09 um
+worm 0 pin 10 | simply shifted: -1.06..-0.00 um | shift -0.03 um, tilt 0.01, 5.52 mrad: -0.24..0.14 um
+wheel 15 pin 4 | simply shifted: -0.00..-0.00 um | shift 0.00 um, tilt 0.00, 0.00 mrad: -0.00..0.00 um
+wheel 15 pin 6 | simply shifted: -0.31..-0.00 um | shift 0.00 um, tilt 0.00, -1.65 mrad: -0.08..0.02 um
+wheel 15 pin 8 | simply shifted: -0.63..-0.00 um | shift 0.00 um, tilt 0.01, -3.30 mrad: -0.15..0.05 um
+wheel 15 pin 10 | simply shifted: -0.95..-0.00 um | shift 0.00 um, tilt 0.01, -4.95 mrad: -0.23..0.07 um
+wheel 10.5 pin 4 | simply shifted: -0.00..-0.00 um | shift 0.00 um, tilt 0.00, 0.00 mrad: -0.00..0.00 um
+wheel 10.5 pin 6 | simply shifted: -0.35..-0.00 um | shift 0.00 um, tilt 0.01, -1.78 mrad: -0.08..0.02 um
+wheel 10.5 pin 8 | simply shifted: -0.69..-0.00 um | shift 0.00 um, tilt 0.01, -3.57 mrad: -0.15..0.05 um
+wheel 10.5 pin 10 | simply shifted: -1.04..-0.00 um | shift 0.00 um, tilt 0.01, -5.35 mrad: -0.23..0.07 um
+wheel 6 pin 4 | simply shifted: -0.00..-0.00 um | shift 0.00 um, tilt 0.00, -0.00 mrad: -0.00..0.00 um
+wheel 6 pin 6 | simply shifted: -0.36..-0.00 um | shift 0.00 um, tilt 0.01, -1.87 mrad: -0.07..0.02 um
+wheel 6 pin 8 | simply shifted: -0.71..-0.00 um | shift 0.00 um, tilt 0.01, -3.75 mrad: -0.14..0.05 um
+wheel 6 pin 10 | simply shifted: -1.07..-0.00 um | shift 0.00 um, tilt 0.02, -5.62 mrad: -0.20..0.07 um
+== pin_direction.py
+difference of the two groove middle surfaces: -0.11..0.11 um
+== clearance.py
+fit rms um 15.4 tooth half thickness at pitch 3.509
+place 15 own flank gap min -0.379 | neighbour tooth min gap 5.47 mm at -0 deg | nose 25 mm starting 8.5 / 12 mm above pitch: -8.3 / 5.3 mm | pin clear of the wheel beyond never
+place 10.5 own flank gap min -0.254 | neighbour tooth min gap 5.46 mm at -0 deg | nose 25 mm starting 8.5 / 12 mm above pitch: -5.9 / 5.9 mm | pin clear of the wheel beyond never
+place 6 own flank gap min -0.243 | neighbour tooth min gap 5.46 mm at -2 deg | nose 25 mm starting 8.5 / 12 mm above pitch: -4.5 / 6.0 mm | pin clear of the wheel beyond never
+== setup_errors.py
+worm 0 10 um along x (worm axis) -> -0.4..1.0 um
+worm 0 10 um along y (centre distance) -> -2.4..2.6 um
+worm 0 10 um along z (height) -> -0.2..0.3 um
+worm 0 10 um/100 mm about y -> -0.6..0.6 um
+worm 0 10 um/100 mm about z -> -1.4..2.5 um
+wheel 15 10 um along x (worm axis) -> -0.0..0.0 um
+wheel 15 10 um along y (centre distance) -> -0.6..0.7 um
+wheel 15 10 um along z (height) -> -0.2..0.0 um
+wheel 15 10 um/100 mm about y -> -2.8..2.9 um
+wheel 15 10 um/100 mm about z -> -0.2..0.7 um
+wheel 6 10 um along x (worm axis) -> -0.0..0.0 um
+wheel 6 10 um along y (centre distance) -> -0.5..0.9 um
+wheel 6 10 um along z (height) -> -1.0..0.7 um
+wheel 6 10 um/100 mm about y -> -2.7..2.7 um
+wheel 6 10 um/100 mm about z -> -0.2..0.6 um
+== drive_train.py
+normal shift per arcsec of slow axis 0.683 um; per arcsec of fast axis 0.0341 um
+drum off centre by 2 um (amplitude)                          0.94 um at the flank
+drum radius 1 um wrong, over 30 deg                          1.97 um at the flank
+sector radius 5 um off, over 30 deg                          1.23 um at the flank
+band 1 um thicker along its length (neutral line 0.5), 30 deg 0.98 um at the flank
+pinion 24 teeth m2.5, grade N5 limit +-9.5 um at r 30        2.23 um at the flank
+gear 60 teeth, grade N5 limit +-12.5 um at r 75              2.93 um at the flank
+table bearing runout 2 um seen over +-15 deg only (x0.26)    0.49 um at the flank
+bought worm gear, lead error 30 um at pitch radius 120       35.21 um at the flank
+dead centre axial wobble 0.5 um                              0.50 um at the flank
+bands: bending 275 MPa, twist edge 159 MPa, each 936 N/mm, two at the tooth 7.7 N/um drum turn for 36 deg: 288 deg
+micrometer at r=60 mm on the fast shaft per 1 um of infeed: 8.5 um
+carbide 6 mm shank, 17 mm free: 23 N/um at the tip
+steel 6 mm shank, 17 mm free: 8 N/um at the tip
+4 mm pin on 3 mm carbide shank: 1.5 N/um
+worm ground area 27143 mm2, 0.15 mm stock 4072 mm3; pin loses (G=300) 44.1 um radius rough, 0.90 um for the last 3 um per flank 0.225
+wheel ground area 54720 mm2, 0.15 mm stock 8208 mm3; pin loses (G=300) 88.9 um radius rough, 1.81 um for the last 3 um per flank 0.023
+40 balls +-0.25 um: single ball place sd 0.25 um at the ball ring (r 127); averaged over 40 pairs much smaller
+40 balls +-0.50 um: single ball place sd 0.51 um at the ball ring (r 127); averaged over 40 pairs much smaller
+== sensitivity.py
+baseline (859, 1201, 5.8)
+worm once-per-turn +-1 um                            mean  812 worst  773  (-5 %)
+worm once-per-turn +-2 um                            mean  740 worst  678  (-14 %)
+worm once-per-turn +-3 um                            mean  660 worst  575  (-23 %)
+worm once-per-turn +-5 um                            mean  510 worst  367  (-41 %)
+worm lead error +-2 um over the 30 deg               mean  814 worst  786  (-5 %)
+worm lead error +-5 um over the 30 deg               mean  744 worst  720  (-13 %)
+worm lead error +-10 um over the 30 deg              mean  528 worst  409  (-39 %)
+worm bow 2 um                                        mean  849 worst  845  (-1 %)
+worm bow 5 um                                        mean  800 worst  781  (-7 %)
+tooth random +-1 um                                  mean  848 worst  804  (-1 %)
+tooth random +-2 um                                  mean  799 worst  702  (-7 %)
+tooth random +-3 um                                  mean  787 worst  693  (-8 %)
+tooth random +-5 um                                  mean  698 worst  490  (-19 %)
+wheel eccentric 5 um                                 mean  846 worst  807  (-1 %)
+wheel eccentric 10 um                                mean  822 worst  766  (-4 %)
+wheel eccentric 20 um                                mean  782 worst  710  (-9 %)
+centre distance off 5 um                             mean  836 worst  811  (-3 %)
+centre distance off 10 um                            mean  800 worst  772  (-7 %)
+centre distance off 20 um                            mean  742 worst  719  (-14 %)
+worm axial place off 20 um                           mean  841 worst  809  (-2 %)
+worm axial place off 50 um                           mean  801 worst  760  (-7 %)
+wheel height off 20 um                               mean  859 worst  857  (+0 %)
+wheel height off 50 um                               mean  859 worst  854  (+0 %)
+pin taper +-1 um over its length                     mean  764 worst  735  (-11 %)
+pin taper +-2 um over its length                     mean  663 worst  626  (-23 %)
+pin taper +-3 um over its length                     mean  578 worst  543  (-33 %)
+== budget.py
+steel band, after trimming   median  74 %  (10..90 %:  57.. 86) of the error-free 818
+steel band, first try        median  57 %  (10..90 %:  36.. 71) of the error-free 818
+bought worm gear set         median  43 %  (10..90 %:  35.. 70) of the error-free 818
+bought rotary table          median  60 %  (10..90 %:  41.. 78) of the error-free 818
+encoders                     median  77 %  (10..90 %:  64.. 87) of the error-free 818

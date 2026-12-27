@@ -18,6 +18,10 @@ STEP: [step/](step/) (배치 확인용 / for checking the layout only). 2026-12-
 
 **상태 / Status:** 형상과 하중 분담만 계산했고 시제품은 없습니다. Geometry and load sharing calculated only, no prototype.
 
+## 이어지는 자료 / Further work
+- [worm-support/](worm-support/): 웜 축을 받칠 베어링 비교 / worm shaft bearings compared (Korean)
+- [grinder/](grinder/): 기어비 20:1로 웜과 휠을 가는 연삭기 구상, 그림과 영상, 첫 실험 도면 / grinder concept, pictures, video and first test drawings (Korean)
+
 ## 계산 다시 하기 / Reproduce
 ```
 pip install numpy scipy matplotlib
