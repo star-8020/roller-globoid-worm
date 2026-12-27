@@ -1,0 +1,71 @@
+
+=== preload 3.0 kN, wheel 765 N m, r2 148, axial 5.2 kN, lift-off 6.5 kN
+name | angle Dw* Z* Lwe* | starts at x, span | ka each, support total N/um, defl um | drag N m | back-driving 300.0t 765.0 | start N m | preload +10 K kN | S0 normal, 3x shock | L10 h
+31308 (SKF)        | 29 10.8 16 14.4 | 71 167 | 482 671 102 | 0.22..1.9 | 80..69 89..84 | 44..80 | -1.2 | 22, 11 | 347539
+31309 class 5 NSK  | 29 11.8 16 17.5 | 81 189 | 563 775 95 | 0.25..2.1 | 80..68 89..84 | 45..84 | -1.6 | 29, 14 | 794608
+JW4549/JW4510      | 30 10.8 17 18.9 | 76 181 | 678 897 88 | 0.23..2.0 | 80..68 89..84 | 44..82 | -2.0 | 31, 15 | 917797
+55200C/55437 NTN   | 30 13.0 17 21.8 | 91 212 | 771 1007 84 | 0.26..2.3 | 80..67 89..83 | 45..87 | -2.6 | 42, 20 | 874071
+72225C/72487 NTN   | 26 15.7 15 27.7 | 100 237 | 647 920 87 | 0.35..2.6 | 80..65 88..83 | 47..94 | -1.7 | 58, 28 | 2087321
+78215C/78551 NTN   | 30 18.5 14 29.8 | 111 258 | 818 1024 83 | 0.32..2.6 | 80..64 88..82 | 46..95 | -3.3 | 66, 32 | 4570016
+ZARN4580 half      | support 1025 N/um, defl 83 | drag 0.6..1.8 | 78..70 88..85 | start 52..78 | S0 17, 11 | 9997 h | lift-off 16 kN
+ZARN4580 full      | support 1052 N/um, defl 82 | drag 1.2..3.6 | 74..58 86..80 | start 65..116 | S0 10, 8 | 1562 h | lift-off 33 kN
+ZARF45130 heavy    | support 1117 N/um, defl 80 | drag 3.5..10.5 | 59..12 80..62 | start 114..262 | S0 11, 10 | 3170 h | lift-off 72 kN
+
+=== preload 5.0 kN, wheel 765 N m, r2 148, axial 5.2 kN, lift-off 10.8 kN
+name | angle Dw* Z* Lwe* | starts at x, span | ka each, support total N/um, defl um | drag N m | back-driving 300.0t 765.0 | start N m | preload +10 K kN | S0 normal, 3x shock | L10 h
+31308 (SKF)        | 29 10.8 16 14.4 | 71 167 | 507 699 100 | 0.37..3.2 | 79..61 88..81 | 48..107 | -1.2 | 18, 11 | 154346
+31309 class 5 NSK  | 29 11.8 16 17.5 | 81 189 | 592 806 93 | 0.42..3.5 | 79..58 88..80 | 49..114 | -1.7 | 24, 14 | 352092
+JW4549/JW4510      | 30 10.8 17 18.9 | 76 181 | 713 932 87 | 0.39..3.4 | 79..59 88..81 | 48..111 | -2.0 | 25, 15 | 410527
+55200C/55437 NTN   | 30 13.0 17 21.8 | 91 212 | 812 1044 83 | 0.44..3.8 | 79..57 88..79 | 49..119 | -2.7 | 35, 20 | 391944
+72225C/72487 NTN   | 26 15.7 15 27.7 | 100 237 | 680 956 86 | 0.59..4.3 | 78..53 88..78 | 52..130 | -1.7 | 48, 28 | 909692
+78215C/78551 NTN   | 30 18.5 14 29.8 | 111 258 | 861 1059 82 | 0.54..4.4 | 78..53 88..78 | 51..133 | -3.4 | 54, 32 | 2044153
+ZARN4580 half      | support 1025 N/um, defl 83 | drag 0.6..1.8 | 78..70 88..85 | start 52..78 | S0 17, 11 | 9997 h | lift-off 16 kN
+ZARN4580 full      | support 1052 N/um, defl 82 | drag 1.2..3.6 | 74..58 86..80 | start 65..116 | S0 10, 8 | 1562 h | lift-off 33 kN
+ZARF45130 heavy    | support 1117 N/um, defl 80 | drag 3.5..10.5 | 59..12 80..62 | start 114..262 | S0 11, 10 | 3170 h | lift-off 72 kN
+
+O 420 wheel (a 300, r1 90, body length 140 ASM). The deflection column still uses the 320 mesh stiffness: compare support stiffness only
+
+=== preload 7.5 kN, wheel 3150 N m, r2 210, axial 15.0 kN, lift-off 16.2 kN
+name | angle Dw* Z* Lwe* | starts at x, span | ka each, support total N/um, defl um | drag N m | back-driving 1000.0t 3150.0 | start N m | preload +10 K kN | S0 normal, 3x shock | L10 h
+31308 (SKF)        | 29 10.8 16 14.4 | 90 205 | 528 620 77 | 0.56..4.8 | 91..83 94..91 | 51..138 | -2.3 | 8, 4 | 12186
+31309 class 5 NSK  | 29 11.8 16 17.5 | 90 207 | 617 736 72 | 0.64..5.3 | 91..82 94..91 | 52..149 | -2.3 | 11, 5 | 27880
+JW4549/JW4510      | 30 10.8 17 18.9 | 90 209 | 743 834 69 | 0.58..5.0 | 91..82 94..91 | 51..144 | -3.1 | 11, 5 | 32122
+55200C/55437 NTN   | 30 13.0 17 21.8 | 90 210 | 845 968 66 | 0.66..5.6 | 91..81 94..91 | 53..156 | -2.9 | 15, 7 | 30572
+72225C/72487 NTN   | 26 15.7 15 27.7 | 90 217 | 709 914 68 | 0.88..6.4 | 90..79 94..90 | 57..173 | -1.1 | 21, 10 | 73556
+78215C/78551 NTN   | 30 18.5 14 29.8 | 90 217 | 897 1050 65 | 0.80..6.6 | 90..79 94..90 | 56..176 | -2.1 | 24, 11 | 159948
+ZARN4580 half      | support 893 N/um, defl 68 | drag 0.6..1.8 | 91..88 94..93 | start 51..76 | S0 12, 4 | 2677 h | lift-off 16 kN
+ZARN4580 full      | support 914 N/um, defl 68 | drag 1.2..3.6 | 90..85 94..92 | start 64..114 | S0 8, 4 | 690 h | lift-off 33 kN
+ZARF45130 heavy    | support 947 N/um, defl 67 | drag 3.5..10.5 | 85..71 92..88 | start 112..258 | S0 10, 7 | 2072 h | lift-off 72 kN
+
+=== preload 10.0 kN, wheel 3150 N m, r2 210, axial 15.0 kN, lift-off 21.6 kN
+name | angle Dw* Z* Lwe* | starts at x, span | ka each, support total N/um, defl um | drag N m | back-driving 1000.0t 3150.0 | start N m | preload +10 K kN | S0 normal, 3x shock | L10 h
+31308 (SKF)        | 29 10.8 16 14.4 | 90 205 | 544 634 76 | 0.75..6.4 | 91..79 94..90 | 54..171 | -2.4 | 7, 4 | 8202
+31309 class 5 NSK  | 29 11.8 16 17.5 | 90 207 | 635 753 72 | 0.85..7.1 | 90..78 94..90 | 57..186 | -2.4 | 10, 5 | 18740
+JW4549/JW4510      | 30 10.8 17 18.9 | 90 209 | 764 852 69 | 0.77..6.7 | 91..79 94..90 | 55..179 | -3.2 | 10, 5 | 21704
+55200C/55437 NTN   | 30 13.0 17 21.8 | 90 210 | 870 989 66 | 0.88..7.5 | 90..77 94..90 | 57..195 | -2.9 | 14, 7 | 20685
+72225C/72487 NTN   | 26 15.7 15 27.7 | 90 217 | 729 936 67 | 1.17..8.6 | 90..75 94..89 | 63..217 | -1.2 | 19, 10 | 48996
+78215C/78551 NTN   | 30 18.5 14 29.8 | 90 217 | 923 1073 65 | 1.07..8.8 | 90..75 94..89 | 61..222 | -2.1 | 22, 11 | 108072
+ZARN4580 half      | support 893 N/um, defl 68 | drag 0.6..1.8 | 91..88 94..93 | start 51..76 | S0 12, 4 | 2677 h | lift-off 16 kN
+ZARN4580 full      | support 914 N/um, defl 68 | drag 1.2..3.6 | 90..85 94..92 | start 64..114 | S0 8, 4 | 690 h | lift-off 33 kN
+ZARF45130 heavy    | support 947 N/um, defl 67 | drag 3.5..10.5 | 85..71 92..88 | start 112..258 | S0 10, 7 | 2072 h | lift-off 72 kN
+
+same envelope and C0, only the roller size changed (31309, 3 kN): Dw, Z, Lwe -> stiffness of one bearing
+Dw 8 Z 24 Lwe 16: C0 107 kN, ka 756 N/um
+Dw 10 Z 19 Lwe 16: C0 103 kN, ka 613 N/um
+Dw 12 Z 16 Lwe 16: C0 101 kN, ka 525 N/um
+Dw 14 Z 14 Lwe 16: C0 100 kN, ka 465 N/um
+
+one end matched pair (2 x JW4549 or 31309 DF) + NK45/20, preload 3 kN
+JW4549/JW4510 support 712 N/um, defl 99
+31309 class 5 NSK support 637 N/um, defl 105
+without the 0.58 correction, 3 kN:
+31308 (SKF) 1015 N/um 84 um
+31309 class 5 NSK 1149 N/um 79 um
+JW4549/JW4510 1316 N/um 75 um
+55200C/55437 NTN 1447 N/um 73 um
+72225C/72487 NTN 1349 N/um 75 um
+78215C/78551 NTN 1427 N/um 73 um
+
+standstill: contact half-width um at 3 kN preload, and the roller movement for a table wobble of 5 arcsec
+31308 (SKF) b 37 um, movement +-8 um
+78215C/78551 NTN b 36 um, movement +-12 um
