@@ -1,0 +1,8 @@
+new: centre pitch 4.43..6.20 mm. T min 1831, 5 % 1866, mean 2055 | loaded min 10, 5 % 11, mean 12.7 | above 30 % mean 8.7 | facing 18
+   teeth +-3 um: T min 1369, 5 % 1420, mean 1690 | loaded min 9, 5 % 9, mean 12.0 | above 30 % mean 7.2 | facing 18
+old: centre pitch 4.59..5.03 mm. T min 429, 5 % 664, mean 1079 | loaded min 3, 5 % 3, mean 5.3 | above 30 % mean 4.3 | facing 35
+   teeth +-3 um: T min 554, 5 % 620, mean 1052 | loaded min 3, 5 % 3, mean 5.3 | above 30 % mean 4.4 | facing 36
+three: centre pitch 4.44..6.17 mm. T min 1533, 5 % 1648, mean 1893 | loaded min 11, 5 % 12, mean 13.4 | above 30 % mean 8.1 | facing 18
+   teeth +-3 um: T min 1163, 5 % 1236, mean 1546 | loaded min 9, 5 % 11, mean 12.8 | above 30 % mean 6.3 | facing 18
+long: centre pitch 4.59..5.85 mm. T min 732, 5 % 843, mean 1307 | loaded min 4, 5 % 5, mean 7.5 | above 30 % mean 5.5 | facing 58
+   teeth +-3 um: T min 478, 5 % 661, mean 1137 | loaded min 4, 5 % 5, mean 7.3 | above 30 % mean 5.0 | facing 58

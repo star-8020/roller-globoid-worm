@@ -1,0 +1,9 @@
+none                               T 1901/2031 rollers 12.7
+centre distance +10 um             T 1792/1959 rollers 12.4
+centre distance -10 um             T 1806/1955 rollers 12.5
+centre distance +20 um             T 1573/1754 rollers 12.1
+wheel axial +20 um                 T 1590/1859 rollers 12.2
+wheel axial -20 um                 T 1339/1522 rollers 11.4
+skew +0.01 deg                     T 1834/1948 rollers 12.6
+skew -0.01 deg                     T 1774/2011 rollers 12.6
+tilt in wheel plane 0.01 deg       T 1297/1532 rollers 11.3

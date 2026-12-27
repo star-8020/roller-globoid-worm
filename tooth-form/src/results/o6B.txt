@@ -1,0 +1,4 @@
+a190 i25.00 z50 D4 L10.4 w56 | b-0.30 skew4.825 t0 31.58 range 9.8-37.8 r2 148.87 zc 11.7 | T 1071/1778 rollers 7/11.3 (>30% 5/6.8) threadtip 0.2 rpm 21 worm 183 long
+a190 i16.00 z48 D4 L10.4 w56 | b6.11 skew5.387 t0 34.04 range 4.8-35.6 r2 149.05 zc 0.2 | T 1139/1915 rollers 11/13.7 (>30% 3/8.3) threadtip 0.2 rpm 34 worm 174 long
+a190 i16.00 z32 D5 L14.4 w56 | b13.73 skew5.407 t0 17.10 range 8.8-38.0 r2 147.70 zc 11.8 | T 1179/1891 rollers 7/9.6 (>30% 2/4.0) threadtip 1.0 rpm 32 worm 182 long
+a190 i20.00 z40 D5 L10.4 w56 | b3.99 skew5.085 t0 27.03 range 11.9-43.2 r2 147.71 zc 8.9 | T 1092/1780 rollers 7/9.4 (>30% 3/5.8) threadtip 0.3 rpm 23 worm 202 long
