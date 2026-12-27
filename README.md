@@ -28,6 +28,9 @@ STEP body checks are separate and sampled. Working contacts need an elastic mode
 
 ## 이어지는 자료 / Further work
 - [worm-support/](worm-support/): 웜 축을 받칠 베어링 비교 / worm shaft bearings compared (Korean)
+- [tooth-form/](tooth-form/): 힘을 받는 롤러가 평균 5개에서 13개로 느는 치형 후보 / tooth form candidate that raises the mean number of loaded rollers from 5 to 13
+- [roller-lip/](roller-lip/): 롤러가 넘어지지 않게 잡는 홈 턱 / lip in the groove that keeps rollers from tipping
+- [return-path/](return-path/): 방향 전환부를 엔드캡으로 옮긴 회수로 / return path with the turns in the end caps
 - [grinder/](grinder/): 기어비 20:1로 웜과 휠을 가는 연삭기 구상, 그림과 영상, 첫 실험 도면 / grinder concept, pictures, video and first test drawings (Korean)
 
 ## 계산 다시 하기 / Reproduce
@@ -55,5 +58,5 @@ python thrust.py            # 부싱 턱 하중과 효율 / flange load and effi
 The person disclosing this will not seek patents on it. Anyone may make and use it. No rights under patents of others are granted.
 
 ## 라이선스 / Licence
-- 코드 / Code (`src/`, `circulation/`, `tests/`): Apache-2.0, [LICENSE](LICENSE)
+- 코드 / Code (`src/`, `circulation/`, `tests/`, `tooth-form/src/`, `roller-lip/calc/`, `return-path/*.py`): Apache-2.0, [LICENSE](LICENSE)
 - 문서, 그림, 좌표, STEP / Text, figures, points, STEP: CC BY 4.0, [LICENSE-docs](LICENSE-docs)

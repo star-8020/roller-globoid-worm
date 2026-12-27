@@ -184,6 +184,19 @@ Two axes, standing for the wheel axis and the worm axis, are set at the centre d
 - **20:1:** a pair of spur gears (2.5:1) and a drum with steel bands (8:1). A worm gear, or angle encoders with motors, can also tie the axes.
 - **Tooth spacing:** an index plate of 40 equal balls in contact is moved one ball at a time.
 
+### 7.5 Tooth form that engages more rollers [calculated, not built]
+![Rollers under load compared](tooth-form/loaded_rollers.png)
+
+The roller rows are placed only on the flanks facing outward at both ends of the worm (24 to 43° from the throat), and the worm axis is tilted 3.4° from square to the wheel axis. In this zone the curvature of the roller row as seen from the tooth stays nearly constant, so several rollers touch one fixed flank together. Wheel and worm are each in one piece; one end of the worm carries load in one direction and the other end in the opposite direction. With neighbouring rollers 0.1 mm apart, the mean number of loaded rollers rose from 5.3 to 12.7 and the mean torque from 1,080 to 2,060 N·m (2000 MPa) in the calculation. The worm becomes 215 mm long and 209 mm in diameter. Return path and roller retention have not been drawn for this form. Details: [tooth-form/](tooth-form/).
+
+### 7.6 Lip in the groove that holds the rollers [calculated, not built]
+![Section through the lip](roller-lip/lip_section.png)
+
+The middle of the groove floor is raised to form a lip, and about 2 mm of the inner end of each roller sits in the narrow slot between lip and raceway. Where no tooth faces the roller, it can tilt only about 3° (5° with tolerances added up). The lip is part of the worm, so no part is added. It does not stop neighbouring rollers from rubbing or from skewing in the direction of travel; wedge-shaped spacers between neighbouring rollers, held by the same lip, are proposed for this. Details: [roller-lip/](roller-lip/).
+
+### 7.7 Return path with the turns in rotating end caps [proposed, design in progress]
+Only straight return slots, running from end face to end face, are cut in the one-piece worm. The turns joining raceway and slot are open channels in the inner faces of two end caps that rotate with the worm, and the end faces of the worm close these channels. No hidden machining remains, and the rollers are filled in with one cap removed. Variants: return through a stationary cover outside the worm, and return between a bored worm and a separate shaft. Details: [return-path/](return-path/).
+
 ## 8. Method and limits
 Worm and wheel are rigid and only the rollers deform (two contacts, Palmgren's formula). Tooth strength and life were estimated only for the size in section 7.2. In the results of section 4 the relief of the worm raceway depends only on the position on the worm, so the raceway is the envelope of the tooth. The surfaces of section 7.2 have no relief, and the STEP surfaces agree with the calculated points within 1 µm. **Deformation of shaft and bushings, edge stress, temperature, noise and vibration were not calculated, and nothing has been tested.** Balls were given a contact angle of 45° and a groove conformity of 0.54. The tooth flank is the best shape found from several starting points, not a proven optimum; the torque varies by about 10 % with the search. The geometry agreed with a separate 3-D closest-point calculation within 0.3 µm and the capacity with a separate simple calculation within 1 %.
 
