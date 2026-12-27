@@ -140,6 +140,8 @@ The dimensions suit needle rollers that are on sale (4 mm diameter, 11.8 mm long
 
 **Correction:** the tooth flank coordinates first published were wrong by up to about 0.3 mm and have been replaced. The torque was recalculated with straight rollers and changed from about 850 to about 765 N·m. The tip thickness in the drawing is the value before the correction.
 
+**Correction 2 (2026-12-27):** the roller layout in the first assembly STEP (`assembly-320_pure-motion.zip`) cannot be built. The centre spacing is about 4.05 mm, but the axes of neighbouring rollers lean toward each other, so the ends of 167 of the 184 pairs in each circuit overlap. With a spacing that varies along the path, each circuit holds 162 rollers, 648 in all, with at least 0.1 mm between rollers. The new assembly is `step/assembly-320_circulation-162.zip`; the calculation is in [circulation/](circulation/README.ko.md) (Korean). Torque, life and deflection below were calculated with the overlapping layout and have to be recalculated. The load path holds 11 to 14 % fewer rollers, so the torque is estimated at about 660 to 680 N·m.
+
 ![Assembly](figures/fig10_assembly.png)
 
 | Item | Value |
@@ -150,10 +152,10 @@ The dimensions suit needle rollers that are on sale (4 mm diameter, 11.8 mm long
 | Flank angle, wrap, angle of the tooth around the worm | 16°, ±15°, ±28° |
 | Tooth thickness (pitch / tip) | 7.07 / 3.8 mm |
 | Return path | 4 slots of 4.2 × 12.2 mm |
-| Rollers | about 195 in each of 4 loops |
+| Rollers | 162 in each of 4 loops (the first value, about 195, cannot be built because the rollers overlap) |
 | Preload | raceways 12 µm closer together |
 
-- **Torque:** about 765 N·m at 2000 MPa at the weakest moment, less with manufacturing errors.
+- **Torque:** about 765 N·m at 2000 MPa at the weakest moment (overlapping layout; about 660 to 680 N·m estimated after correction 2), less with manufacturing errors.
 - **Life:** line-contact formula of ISO 281, about 6.3 million wheel revolutions at 500 N·m and 1.5 million at 1000 N·m (90 %).
 - **Speed:** wheel 33 rpm at the catalogue limit of 4 m/s for roller guides.
 - **Teeth:** nominal bending stress at the root about 55 MPa at 2000 N·m, without stress concentration.

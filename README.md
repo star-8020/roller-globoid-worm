@@ -11,12 +11,20 @@ A defensive publication of an hourglass worm gear in which two roller rows recir
 
 ![3D assembly](figures/fig10_assembly.png)
 
-STEP: [step/](step/) (배치 확인용 / for checking the layout only). 2026-12-27: 톱니 옆면 좌표와 토크를 고쳤습니다. Tooth flank coordinates and torque corrected.
+STEP: [step/](step/) (배치 확인용 / for checking the layout only). 2026-12-27: 톱니 옆면 좌표와 토크를 고쳤습니다. Tooth flank coordinates and torque corrected. 처음 조립 STEP은 이웃 롤러가 겹쳐 만들 수 없습니다. `assembly-320_circulation-162.zip`을 보세요. Neighbouring rollers overlap in the first assembly STEP; use `assembly-320_circulation-162.zip`.
 
 ## 기본 구조 / Basic structure
 ![Assembly](figures/fig1_one_piece.png)
 
 **상태 / Status:** 형상과 하중 분담만 계산했고 시제품은 없습니다. Geometry and load sharing calculated only, no prototype.
+
+## 3D 순환 솔버 / 3D roller circulation
+
+[한국어 실행 안내와 검증 범위](circulation/README.ko.md) · RGW320, Ø4 × 11.8 mm.
+Run `python -m circulation solve --out run` then `python -m circulation view --out run`.
+The interval clearance test covers rigid rollers under the computed spacing law.
+[예시 결과와 3D 뷰어 / Example results and 3-D viewer](circulation/example/) (HTML을 내려받아 여세요 / download the HTML and open it).
+STEP body checks are separate and sampled. Working contacts need an elastic model.
 
 ## 이어지는 자료 / Further work
 - [worm-support/](worm-support/): 웜 축을 받칠 베어링 비교 / worm shaft bearings compared (Korean)
@@ -47,5 +55,5 @@ python thrust.py            # 부싱 턱 하중과 효율 / flange load and effi
 The person disclosing this will not seek patents on it. Anyone may make and use it. No rights under patents of others are granted.
 
 ## 라이선스 / Licence
-- 코드 / Code (`src/`): Apache-2.0, [LICENSE](LICENSE)
+- 코드 / Code (`src/`, `circulation/`, `tests/`): Apache-2.0, [LICENSE](LICENSE)
 - 문서, 그림, 좌표, STEP / Text, figures, points, STEP: CC BY 4.0, [LICENSE-docs](LICENSE-docs)

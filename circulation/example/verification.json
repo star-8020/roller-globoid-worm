@@ -1,0 +1,82 @@
+{
+  "A1": {
+    "ok": true,
+    "tested": 273881,
+    "level": 10,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 0.11154964307147747,
+    "retained_cells_bound_mm": 0.10000031767148221
+  },
+  "A2": {
+    "ok": true,
+    "tested": 273881,
+    "level": 10,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 0.11154964307558218,
+    "retained_cells_bound_mm": 0.10000031766954717
+  },
+  "B1": {
+    "ok": true,
+    "tested": 273949,
+    "level": 10,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 0.11157726808209428,
+    "retained_cells_bound_mm": 0.10000023641567714
+  },
+  "B2": {
+    "ok": true,
+    "tested": 273949,
+    "level": 10,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 0.11157726807598362,
+    "retained_cells_bound_mm": 0.10000023753010234
+  },
+  "A1-A2": {
+    "ok": true,
+    "tested": 0,
+    "level": 0,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": null,
+    "retained_cells_bound_mm": null
+  },
+  "A1-B1": {
+    "ok": true,
+    "tested": 2026,
+    "level": 1,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 4.372057588278891,
+    "retained_cells_bound_mm": 0.1223399971603599
+  },
+  "A1-B2": {
+    "ok": true,
+    "tested": 1755,
+    "level": 1,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 4.5713140829843555,
+    "retained_cells_bound_mm": 0.10642276293887773
+  },
+  "A2-B1": {
+    "ok": true,
+    "tested": 1755,
+    "level": 1,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 4.5713140829838395,
+    "retained_cells_bound_mm": 0.10642255385631313
+  },
+  "A2-B2": {
+    "ok": true,
+    "tested": 2026,
+    "level": 1,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": 4.372018561005975,
+    "retained_cells_bound_mm": 0.12230251238694842
+  },
+  "B1-B2": {
+    "ok": true,
+    "tested": 0,
+    "level": 0,
+    "minimum_required_mm": 0.1,
+    "sampled_projection_mm": null,
+    "retained_cells_bound_mm": null
+  }
+}
